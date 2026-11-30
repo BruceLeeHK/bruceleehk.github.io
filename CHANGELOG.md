@@ -1,4 +1,32 @@
-# 修復日誌 (v9.146 — 2026-11-27)
+# 修復日誌 (v9.147 — 2026-11-30)
+
+## v9.147《曱甴屎關鍵詞優化》blog-28 標題詞序重排＋meta 重寫＋圖鑑圖檔 SEO 改名（2026-11-30）
+
+基於 v9.146（v9.144 版本樹；v9.145 跨境專區持續擱置），按用戶《曱甴屎關鍵詞優化.docx》執行——
+「曱甴屎」已穩佔首頁第 6.7 名但 0 點擊，針對「頂部圖片欄攔截」與「標題前綴過長核心詞被推後」兩大成因：
+
+- 【標題詞序重排】blog-28 ZH title／og:title／H1／正文 H2／JSON-LD headline 共 5 處，由
+  「【家居害蟲糞便圖鑑】老鼠屎 vs 曱甴屎 vs 壁虎屎點樣分？一張表睇晒＋發現排泄物點處理」改為
+  「曱甴屎 vs 老鼠屎 vs 壁虎屎點樣分？【家居害蟲糞便圖鑑】一張表睇晒＋發現排泄物點處理」——
+  核心搜尋詞「曱甴屎」提前至第一位置，手機版 SERP 不再被前綴折疊
+- 【meta description 重寫】「屋企發現黑色顆粒唔知係咩？一張表睇晒曱甴屎 vs 老鼠屎 vs 壁虎屎點樣分：…」
+  核心詞前置，令 Google 優先採用 meta 摘要、杜絕抓到 hero 殘餘字眼（「得快. …」）；
+  og:description 與 JSON-LD description 三處逐字同步
+- 【圖鑑圖檔 SEO 改名】/assets/img/blog28-droppings-compare.jpg／.webp →
+  cockroach-poop-vs-rat-droppings-hk.jpg／.webp（doc 建議之有意義英文檔名，搶佔 Google 頂部圖片橫欄）；
+  ZH <img> alt 改為「曱甴屎 vs 老鼠屎 vs 壁虎屎特徵對比圖——曱甴屎咖啡渣狀、老鼠屎紡錘形、
+  壁虎屎圓柱白端（家居害蟲糞便圖鑑）」，og:image:alt 同步；EN 版 alt 同步 cockroach poop vs rat droppings 主詞序；
+  ZH+EN 兩頁 og:image／twitter:image／JSON-LD image／img src／source srcset 共 10 處路徑同步
+- 【誠實合規】該對比圖為 AI 示意圖（figcaption 已標明「AI 示意圖」），doc 建議 alt 字面「實拍」二字
+  按零杜撰原則不採用——alt 寫入全部關鍵詞但只描述「對比圖」；真實實拍照片為
+  kitchen-rat-sighting 個案圖，alt 已如實標示個案語境
+- 【首段詞序同步】hero 開首段「老鼠屎、曱甴屎、壁虎屎、床蝨糞漬」→「曱甴屎、老鼠屎、壁虎屎、床蝨糞漬」
+  與新標題詞序一致；JSON-LD dateModified → 2026-11-30
+- 【範圍保護】零 URL 變更、零內容刪減、EN title／meta description／headline 不動（英文關鍵詞結構獨立，
+  本批只同步圖片檔名與 alt）；站內延伸閱讀錨點（blog-25／blog-29／blog-30／blog-31／info hub／首頁）
+  保持錨文本多樣化不動；sitemap 2 URL lastmod→2026-11-30
+
+
 
 ## v9.146《集中權重衝進前 20 名》鼠控權重合流複核＋長尾中段導覽框＋首頁家居滅蟲區塊＋blog-1 避坑指標速查表（2026-11-27）
 
