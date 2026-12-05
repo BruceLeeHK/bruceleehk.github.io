@@ -539,7 +539,7 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
             <div class="dist-card">
                 <h2 id="rodent-reviews-title"><i class="fa-brands fa-google ic" aria-hidden="true" style="color:#4285F4;"></i> Google 地圖真人好評 — 滅鼠客人點講？</h2>
                 <p style="text-align:center;margin:0 0 6px;font-weight:700;font-size:1rem;"><i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> 5.0 <span style="color:#fbbc04;">★★★★★</span>（12 則 Google 真實好評 · 2026-12 核算）</p>
-                <p style="text-align:center;color:var(--text-muted);font-size:.88rem;margin:0 auto 14px;max-width:720px;">以下鼠相關好評節錄自 Google 地圖商家檔案真實評論（去識別化引用；長評僅節錄大意）——<a href="https://www.google.com/maps/place/%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85/@22.3527242,113.4802203,9z" target="_blank" rel="noopener" style="color:var(--primary-dark);font-weight:700;">查看全部 Google 評價</a>。</p>
+                <p style="text-align:center;color:var(--text-muted);font-size:.88rem;margin:0 auto 14px;max-width:720px;">以下鼠相關好評節錄自 Google 地圖商家檔案真實評論（去識別化引用；長評僅節錄大意）——<a href="https://www.google.com/search?q=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&ludocid=9096131924400406664#lrd=0x4a4576073b5833c5:0x7e3bf3cab7fa0088,1,,," target="_blank" rel="noopener noreferrer" class="js-google-reviews-link" style="color:var(--primary-dark);font-weight:700;">查看全部 Google 評價</a>。</p>
                 <div style="display:flex;flex-wrap:wrap;gap:14px;">
                     <figure style="flex:1 1 300px;max-width:420px;margin:0;background:#fff;border:1px solid var(--border,#e2e8f0);border-left:4px solid #fbbc04;border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05);" data-v9152="rodent-review-card-1"><blockquote style="margin:0 0 10px;font-size:.92rem;line-height:1.8;color:var(--text-main);">「夜晚打電話都即刻有人接，WhatsApp 訊息好快回覆；仲簡潔咁講解點樣<b>防止老鼠入屋</b>，<b>免費報價</b>，講解直接清晰，唔會誇大。」</blockquote><figcaption style="font-size:.82rem;color:var(--text-muted,#8a93a3);"><b style="color:var(--text-main);">Iris Chow</b> · ★★★★★ · 2026-11 · <i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google 評論 · 家居防鼠諮詢</figcaption></figure>
                     <figure style="flex:1 1 300px;max-width:420px;margin:0;background:#fff;border:1px solid var(--border,#e2e8f0);border-left:4px solid #fbbc04;border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05);" data-v9152="rodent-review-card-2"><blockquote style="margin:0 0 10px;font-size:.92rem;line-height:1.8;color:var(--text-main);">「村屋老鼠問題一次搞掂，師傅跟進好細心，仲提供<b>中英雙語詳細蟲害報告</b>，屋企同管理處都收貨！」</blockquote><figcaption style="font-size:.82rem;color:var(--text-muted,#8a93a3);"><b style="color:var(--text-main);">Winnie Ng</b> · ★★★★★ · <i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google 評論 · 村屋滅鼠個案</figcaption></figure>
@@ -701,7 +701,20 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
 
 
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e3b28be05e7400cad966a47adefc87e","r":1,"spa":2}' crossorigin="anonymous"></script>
+<!-- v9.153 Google 好評直達（方案A）：手機端自動切換至鎖定 place_id 的商家評價卡片，桌面端原生 href 直開 #lrd 評價彈窗 -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+        const mobileMapsUrl = 'https://www.google.com/maps/search/?api=1&query=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&query_place_id=ChIJxTNYOwd2RUoRiAD6t8rzO34';
+        if (isMobile) {
+            document.querySelectorAll('.js-google-reviews-link').forEach(function (link) {
+                link.setAttribute('href', mobileMapsUrl);
+            });
+        }
+    });
+    </script>
     <script src="/assets/js/search.js?v=9.127" defer></script>
+
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e3b28be05e7400cad966a47adefc87e","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

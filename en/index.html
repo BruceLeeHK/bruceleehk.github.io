@@ -84,7 +84,7 @@
             "latitude": 22.3527242,
             "longitude": 114.1394
         },
-        "hasMap": "https://www.google.com/maps/place/%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85/@22.3527242,113.4802203,9z",
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&query_place_id=ChIJxTNYOwd2RUoRiAD6t8rzO34",
 
         "areaServed": [
             { "@type": "Place", "name": "Hong Kong 香港" },
@@ -176,12 +176,12 @@
     {
       "@context": "https://schema.org",
       "@type": "VideoObject",
-      "name": "Broadcast Drive Kowloon Tong Termite Relapse Rescue: Termatrac T3i Microwave Termite Detection",
-      "description": "A real Kowloon Tong (Broadcast Drive) case: termites kept returning after treatment. Using the Australian-patented Termatrac T3i microwave radar, our master located the colony inside the door frame within 2 hours - non-invasive and precise.",
-      "thumbnailUrl": ["https://bruceleehk.com/assets/img/video-termite-relief-768.jpg"],
-      "uploadDate": "2026-09-13T12:00:00+08:00",
-      "contentUrl": "https://www.youtube.com/shorts/bKqEejFbn6g",
-      "embedUrl": "https://www.youtube.com/embed/bKqEejFbn6g",
+      "name": "Lau Fau Shan Village House Hornet Raid on Bathroom: Vent Blocked and Two Wasp Nests Taken Down in One Shot",
+      "description": "A real Lau Fau Shan (Yuen Long) village-house case: hornets and wasps kept raiding the bathroom through the exhaust vent — the real attractant was a bottle of French perfume. Our master sealed the vent to cut off the escape route, then took down both the large and small nests inside the ceiling cavity with one precise lance shot.",
+      "thumbnailUrl": ["https://bruceleehk.com/assets/img/video-hornet-laufausan-768.jpg"],
+      "uploadDate": "2026-12-04T08:35:16+08:00",
+      "contentUrl": "https://www.youtube.com/shorts/nLKNpJ59rdk",
+      "embedUrl": "https://www.youtube.com/embed/nLKNpJ59rdk",
       "publisher": {
         "@type": "Organization",
         "name": "滅蟲師傅 Pest Control Master",
@@ -625,6 +625,73 @@
             .video-feature { width: min(280px, 86vw); }
         }
         @media (min-width: 769px) { .hero h1 { font-size: 2.5rem; } }
+        /* ===== v9.153 Google 好評直達按鈕（方案A：ludocid 鎖定商家＋#lrd 直達評價視窗；手機端由 JS 切換 query_place_id 商家卡片） ===== */
+        .google-review-badge {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 20px;
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 999px;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+            color: #1e293b;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        .google-review-badge:hover {
+            border-color: #4285f4;
+            box-shadow: 0 4px 12px rgba(66, 133, 244, 0.16);
+            transform: translateY(-1px);
+        }
+        .google-review-badge .g-icon {
+            color: #4285f4;
+            font-weight: 800;
+            font-size: 17px;
+        }
+        .google-review-badge .g-stars {
+            color: #fbbc04;
+            letter-spacing: 1px;
+        }
+        .google-review-badge .g-arrow {
+            color: #64748b;
+            font-size: 13px;
+            margin-left: 2px;
+        }
+        .google-review-footer-cta {
+            text-align: center;
+            margin-top: 24px;
+        }
+        .google-review-all-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 12px 24px;
+            background-color: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            color: #0f172a;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .google-review-all-btn:hover {
+            background-color: #eff6ff;
+            border-color: #4285f4;
+            color: #1d4ed8;
+        }
+        .google-review-all-btn .btn-subtext {
+            font-weight: 400;
+            font-size: 13px;
+            color: #64748b;
+        }
+
     </style>
     <!-- CSP -->
     <meta http-equiv="Content-Security-Policy" content="
@@ -957,30 +1024,27 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
                             <a href="https://wa.me/85252821552?text=Hello%2C%20I%20would%20like%20to%20book%20a%20termite%20treatment" target="_blank" rel="noopener" class="btn-mini btn-mini-wa">💬 WhatsApp Booking · Termite Control</a>
                         </div>
                     </div>
-                    <div class="video-card video-feature" id="termiteReliefCard">
+                    <div class="video-card video-feature" id="laufausanCard">
                         <div class="video-thumb">
                             <picture>
-                                <source media="(max-width: 600px)" srcset="/assets/img/video-termite-relief-600.webp" type="image/webp" width="600" height="1050">
-                                <source srcset="/assets/img/video-termite-relief-768.webp" type="image/webp" width="768" height="1344">
-                                <img src="/assets/img/video-termite-relief-768.jpg" alt="Broadcast Drive Kowloon Tong termite relapse rescue: Termatrac T3i microwave detection of severe door frame termite damage" loading="lazy" decoding="async" width="768" height="1344">
+                                <source media="(max-width: 600px)" srcset="/assets/img/video-hornet-laufausan-600.webp" type="image/webp" width="600" height="1067">
+                                <source srcset="/assets/img/video-hornet-laufausan-768.webp" type="image/webp" width="768" height="1365">
+                                <img src="/assets/img/video-hornet-laufausan-768.jpg" alt="Lau Fau Shan village house real case: hornets raiding the bathroom via the exhaust vent — vent blocked and two ceiling nests taken down in one precision shot" loading="lazy" decoding="async" width="768" height="1365">
                             </picture>
-                            <span class="video-case-badge">📍 Broadcast Drive Real Case: 2-Hour Non-Invasive Precision Detection</span>
+                            <span class="video-case-badge">📍 Lau Fau Shan Real Case: One Shot Takes Down Two Nests</span>
                             <span class="video-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
-                            <button type="button" class="video-facade-hit" id="termiteReliefPlay" aria-label="Play video: Termite Relapse Rescue real case"></button>
+                            <button type="button" class="video-facade-hit" id="laufausanPlay" aria-label="Play video: Lau Fau Shan village house hornet raid on bathroom"></button>
                         </div>
                         <div class="video-info">
-                            <p class="video-title">Termite Relapse Rescue: Real Case</p>
-                            <p class="video-meta">📍 Kowloon Tong (Broadcast Drive) • Termatrac T3i Radar</p>
+                            <p class="video-title">Hornet Nest Removal: Real Case</p>
+                            <p class="video-meta">📍 Lau Fau Shan, Yuen Long • Hornets Night Raid on Bathroom</p>
                         </div>
-                        <p class="video-desc">A real Kowloon Tong (Broadcast Drive) case: termites kept returning after previous treatments. Using the Australian-patented Termatrac T3i microwave radar, our master located the colony hidden inside the door frame within 2 hours — no demolition, precise targeted eradication. Committed to serving 10,000+ households. Not sure which termite company to trust? Read <a href="/en/info/blog-34/" style="color:#7dd3fc;text-decoration:underline;text-underline-offset:2px;">Which Termite Control Company Is Best — 5 criteria, T3i radar detection &amp; price comparison</a>.</p>
+                        <p class="video-desc">A real Lau Fau Shan (Yuen Long) village-house case: hornets and wasps kept raiding the bathroom through the exhaust vent night after night — the real attractant was a <b>bottle of French perfume</b>! Our master sealed the vent first to cut off the escape route, then took down both the large and small nests inside the ceiling cavity with one precise lance shot. Never spray perfume or insecticide at a swarm — get <a href="/en/service/wasp/" style="color:#7dd3fc;text-decoration:underline;text-underline-offset:2px;">professional wasp nest removal</a> instead.</p>
                         <div class="video-cta-row">
                             <a href="/en/ai/" class="btn-mini btn-mini-ai">🔬 Free AI Pest Diagnosis</a>
-                            <a href="https://wa.me/85252821552?text=Hello%2C%20I%20would%20like%20to%20book%20a%20Termatrac%20T3i%20termite%20inspection" target="_blank" rel="noopener" class="btn-mini btn-mini-wa">💬 Book T3i Radar Inspection</a>
+                            <a href="https://wa.me/85252821552?text=Hello%2C%20I%20would%20like%20to%20book%20a%20wasp%20/%20hornet%20nest%20removal" target="_blank" rel="noopener" class="btn-mini btn-mini-wa">💬 Book Wasp Nest Removal</a>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
 
         <!-- v9.40 Rat Control Hub banner -->
         <!-- v9.75 Google reviews & trust badges (GBP signal binding — E-E-A-T; paraphrased, anonymised quotes) -->
@@ -989,15 +1053,29 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
         <section class="container" aria-labelledby="google-reviews-title">
             <div style="max-width:1080px;margin:0 auto;">
                 <h2 id="google-reviews-title" style="text-align:center;font-size:1.3rem;margin:0 0 8px;"><i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Real Google Reviews — What Our Customers Say</h2>
-                <p style="text-align:center;margin:0 auto 14px;" data-v9152="rating-badge-en"><a href="https://www.google.com/maps/place/%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85/@22.3527242,113.4802203,9z" target="_blank" rel="noopener" style="display:inline-block;background:#fff;border:1px solid var(--border,#e2e8f0);border-radius:999px;padding:7px 16px;font-size:.92rem;font-weight:700;color:var(--text-main);box-shadow:0 2px 8px rgba(0,0,0,.06);text-decoration:none;"><i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> 5.0 <span style="color:#fbbc04;">★★★★★</span> (12 genuine Google reviews · Dec 2026)</a></p>
+                <p style="text-align:center;margin:0 auto 14px;" data-v9153="rating-badge-en"><a href="https://www.google.com/search?q=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&ludocid=9096131924400406664#lrd=0x4a4576073b5833c5:0x7e3bf3cab7fa0088,1,,,"
+                   class="google-review-badge js-google-reviews-link"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="See all 12 genuine Google reviews for Pest Control Master">
+                    <span class="g-icon">G</span>
+                    <strong>5.0</strong>
+                    <span class="g-stars">★★★★★</span>
+                    <span>(12 genuine Google reviews · Dec 2026)</span>
+                    <span class="g-arrow">↗</span>
+                </a></p>
                 <p style="text-align:center;color:var(--text-muted,#8a93a3);font-size:.9rem;margin:0 auto 18px;max-width:760px;">Excerpts from genuine reviews on our Google Maps Business Profile (anonymised quotes; long reviews condensed). Live rating and all 12 reviews on Google Maps.</p>
                 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;">
                     <figure style="flex:1 1 300px;max-width:420px;margin:0;background:#fff;border:1px solid var(--border,#e2e8f0);border-left:4px solid #fbbc04;border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05);" data-v9152="review-card-en-1"><blockquote style="margin:0 0 10px;font-size:.92rem;line-height:1.8;color:var(--text-main);">"Village-house rat problem sorted in one visit. Very thorough follow-up, plus a <b>detailed bilingual (EN/ZH) pest report</b> — my estate management accepted it straight away!"</blockquote><figcaption style="font-size:.82rem;color:var(--text-muted,#8a93a3);"><b style="color:var(--text-main);">Winnie Ng</b> · ★★★★★ · <i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google Review · Village-house rat control</figcaption></figure>
                     <figure style="flex:1 1 300px;max-width:420px;margin:0;background:#fff;border:1px solid var(--border,#e2e8f0);border-left:4px solid #fbbc04;border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05);" data-v9152="review-card-en-2"><blockquote style="margin:0 0 10px;font-size:.92rem;line-height:1.8;color:var(--text-main);">"Great customer-focused service! Responsive, attentive and gave a clear few quotation. Thank you."</blockquote><p style="margin:0 0 10px;font-size:.8rem;line-height:1.75;color:var(--text-muted,#8a93a3);border-left:3px solid var(--border,#e2e8f0);padding-left:9px;"><b style="color:var(--text-main);">Owner reply:</b> Thank you, Caroline! For the suspected wasp nest in Mid-Levels we quickly provided a clear quotation and a safe solution. Need professional <a href="/en/service/wasp/" style="color:#059669;font-weight:700;">wasp nest removal</a> or residential pest control? We are just a message away.</p><figcaption style="font-size:.82rem;color:var(--text-muted,#8a93a3);"><b style="color:var(--text-main);">Caroline Tsui</b> · ★★★★★ · 2026-11 · <i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google Review · Mid-Levels wasp nest case</figcaption></figure>
                     <figure style="flex:1 1 300px;max-width:420px;margin:0;background:#fff;border:1px solid var(--border,#e2e8f0);border-left:4px solid #fbbc04;border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05);" data-v9152="review-card-en-3"><blockquote style="margin:0 0 10px;font-size:.92rem;line-height:1.8;color:var(--text-main);">"<b>Compared a few pest control companies</b> before choosing them — <b>quick response</b> and <b>fair pricing</b>."</blockquote><figcaption style="font-size:.82rem;color:var(--text-muted,#8a93a3);"><b style="color:var(--text-main);">Joshua Tang</b> · ★★★★★ · <i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google Review · Fu Shin Estate, Tai Po case</figcaption></figure>
                 </div>
-                <div style="text-align:center;margin-top:16px;">
-                    <a href="https://www.google.com/maps/place/%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85/@22.3527242,113.4802203,9z" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> See all Google reviews</a>
+                <div class="google-review-footer-cta">
+                    <a href="https://www.google.com/search?q=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&ludocid=9096131924400406664#lrd=0x4a4576073b5833c5:0x7e3bf3cab7fa0088,1,,,"
+                       class="google-review-all-btn js-google-reviews-link"
+                       target="_blank" rel="noopener noreferrer">
+                        <span>See all 12 genuine Google reviews</span>
+                        <span class="btn-subtext">(5.0 ★ rating · regularly updated) ↗</span>
+                    </a>
                 </div>
                 <p style="text-align:center;margin:14px auto 0;font-size:.8rem;line-height:1.8;color:var(--text-muted,#8a93a3);"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Registered pest control company · Applied for GLD &amp; LCSD supplier lists · Certified Termatrac T3i operator · committed to serving 10,000+ premises</p>
             </div>
@@ -1322,17 +1400,17 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
         })();
     </script>
     <script>
-    /* v9.9 Facade Pattern: load the YouTube iframe only on click (saves ~1MB initial payload) */
+    /* v9.153 Lau Fau Shan hornet card: load the YouTube iframe only on click (Facade Pattern) */
     (function () {
-        var playBtn = document.getElementById('termiteReliefPlay');
+        var playBtn = document.getElementById('laufausanPlay');
         if (!playBtn) return;
         playBtn.addEventListener('click', function () {
-            var card = document.getElementById('termiteReliefCard');
+            var card = document.getElementById('laufausanCard');
             var thumb = card ? card.querySelector('.video-thumb') : null;
             if (!thumb || thumb.querySelector('iframe')) return;
             var iframe = document.createElement('iframe');
-            iframe.src = 'https://www.youtube.com/embed/bKqEejFbn6g?autoplay=1&rel=0&modestbranding=1&playsinline=1';
-            iframe.title = 'Broadcast Drive Termite Relapse Rescue Video';
+            iframe.src = 'https://www.youtube.com/embed/nLKNpJ59rdk?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+            iframe.title = 'Lau Fau Shan village house hornet raid: vent blocked and two nests taken down in one shot';
             iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
             iframe.allowFullscreen = true;
             iframe.setAttribute('style', 'position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;');
@@ -1394,7 +1472,20 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
 
 
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e3b28be05e7400cad966a47adefc87e","r":1,"spa":2}' crossorigin="anonymous"></script>
+<!-- v9.153 Google 好評直達（方案A）：手機端自動切換至鎖定 place_id 的商家評價卡片，桌面端原生 href 直開 #lrd 評價彈窗 -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+        const mobileMapsUrl = 'https://www.google.com/maps/search/?api=1&query=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&query_place_id=ChIJxTNYOwd2RUoRiAD6t8rzO34';
+        if (isMobile) {
+            document.querySelectorAll('.js-google-reviews-link').forEach(function (link) {
+                link.setAttribute('href', mobileMapsUrl);
+            });
+        }
+    });
+    </script>
     <script src="/assets/js/search.js?v=9.127" defer></script>
+
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e3b28be05e7400cad966a47adefc87e","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

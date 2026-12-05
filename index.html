@@ -94,7 +94,7 @@
             "latitude": 22.3527242,
             "longitude": 114.1394
         },
-        "hasMap": "https://www.google.com/maps/place/%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85/@22.3527242,113.4802203,9z",
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&query_place_id=ChIJxTNYOwd2RUoRiAD6t8rzO34",
 
         "areaServed": [
             { "@type": "Place", "name": "Hong Kong 香港" },
@@ -186,12 +186,12 @@
     {
       "@context": "https://schema.org",
       "@type": "VideoObject",
-      "name": "廣播道龍翔苑白蟻復發救援實錄：Termatrac T3i 微波白蟻探測",
-      "description": "九龍城廣播道龍翔苑真實個案：白蟻滅完又嚟，師傅用澳大利亞 Termatrac T3i 專利微波探測，2 小時全屋無損精準定位門框白蟻大窿，唔使拆牆拆櫃，針對性根治。",
-      "thumbnailUrl": ["https://bruceleehk.com/assets/img/video-termite-relief-768.jpg"],
-      "uploadDate": "2026-09-13T12:00:00+08:00",
-      "contentUrl": "https://www.youtube.com/shorts/bKqEejFbn6g",
-      "embedUrl": "https://www.youtube.com/embed/bKqEejFbn6g",
+      "name": "流浮山村屋虎頭蜂馬蜂夜襲廁所沖涼房實錄：堵風口揮滅蜂長槍一擊端走大細蜂巢",
+      "description": "元朗流浮山村屋真實個案：虎頭蜂及馬蜂連日經抽氣扇風口夜襲廁所沖涼房，惹蜂真凶竟是洗手間一支法國香水。滅蟲師傅先堵實風口切斷蜂群退路，再揮專業滅蜂長槍一擊即中，同時端走天花板暗格大細兩個蜂巢。",
+      "thumbnailUrl": ["https://bruceleehk.com/assets/img/video-hornet-laufausan-768.jpg"],
+      "uploadDate": "2026-12-04T08:35:16+08:00",
+      "contentUrl": "https://www.youtube.com/shorts/nLKNpJ59rdk",
+      "embedUrl": "https://www.youtube.com/embed/nLKNpJ59rdk",
       "publisher": {
         "@type": "Organization",
         "name": "滅蟲師傅 Pest Control Master",
@@ -912,6 +912,73 @@
         @media (min-width: 769px) {
             .hero h1 { font-size: 2.5rem; }
         }
+        /* ===== v9.153 Google 好評直達按鈕（方案A：ludocid 鎖定商家＋#lrd 直達評價視窗；手機端由 JS 切換 query_place_id 商家卡片） ===== */
+        .google-review-badge {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 20px;
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 999px;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+            color: #1e293b;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        .google-review-badge:hover {
+            border-color: #4285f4;
+            box-shadow: 0 4px 12px rgba(66, 133, 244, 0.16);
+            transform: translateY(-1px);
+        }
+        .google-review-badge .g-icon {
+            color: #4285f4;
+            font-weight: 800;
+            font-size: 17px;
+        }
+        .google-review-badge .g-stars {
+            color: #fbbc04;
+            letter-spacing: 1px;
+        }
+        .google-review-badge .g-arrow {
+            color: #64748b;
+            font-size: 13px;
+            margin-left: 2px;
+        }
+        .google-review-footer-cta {
+            text-align: center;
+            margin-top: 24px;
+        }
+        .google-review-all-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 12px 24px;
+            background-color: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            color: #0f172a;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .google-review-all-btn:hover {
+            background-color: #eff6ff;
+            border-color: #4285f4;
+            color: #1d4ed8;
+        }
+        .google-review-all-btn .btn-subtext {
+            font-weight: 400;
+            font-size: 13px;
+            color: #64748b;
+        }
+
     </style>
     
     <meta http-equiv="Content-Security-Policy" content="
@@ -1239,45 +1306,56 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
                             <a href="https://wa.me/85252821552?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E9%A0%90%E7%B4%84%E7%99%BD%E8%9F%BB%E9%98%B2%E6%B2%BB%E6%9C%8D%E5%8B%99" target="_blank" rel="noopener" class="btn-mini btn-mini-wa">💬 WhatsApp 預約 白蟻防治</a>
                         </div>
                     </div>
-                    <div class="video-card video-feature" id="termiteReliefCard">
+                    <div class="video-card video-feature" id="laufausanCard">
                         <div class="video-thumb">
                             <picture>
-                                <source media="(max-width: 600px)" srcset="assets/img/video-termite-relief-600.webp" type="image/webp" width="600" height="1050">
-                                <source srcset="assets/img/video-termite-relief-768.webp" type="image/webp" width="768" height="1344">
-                                <img src="assets/img/video-termite-relief-768.jpg" alt="廣播道龍翔苑白蟻復發救援實錄：Termatrac T3i 微波探測門框白蟻大窿" loading="lazy" decoding="async" width="768" height="1344">
+                                <source media="(max-width: 600px)" srcset="assets/img/video-hornet-laufausan-600.webp" type="image/webp" width="600" height="1067">
+                                <source srcset="assets/img/video-hornet-laufausan-768.webp" type="image/webp" width="768" height="1365">
+                                <img src="assets/img/video-hornet-laufausan-768.jpg" alt="流浮山村屋虎頭蜂馬蜂夜襲廁所沖涼房實錄：堵風口揮滅蜂長槍一擊端走天花板大細蜂巢" loading="lazy" decoding="async" width="768" height="1365">
                             </picture>
-                            <span class="video-case-badge">📍 廣播道龍翔苑實錄：2小時全屋無損精準定位</span>
+                            <span class="video-case-badge">📍 流浮山村屋實錄：堵風口一擊端走大細蜂巢</span>
                             <span class="video-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
-                            <button type="button" class="video-facade-hit" id="termiteReliefPlay" aria-label="播放實錄影片：廣播道龍翔苑白蟻復發救援"></button>
+                            <button type="button" class="video-facade-hit" id="laufausanPlay" aria-label="播放實錄影片：流浮山村屋虎頭蜂馬蜂夜襲廁所沖涼房滅蜂"></button>
                         </div>
                         <div class="video-info">
-                            <p class="video-title">白蟻復發救援實錄</p>
-                            <p class="video-meta">📍 九龍城廣播道龍翔苑 • Termatrac T3i 微波探測</p>
+                            <p class="video-title">流浮山滅蜂實錄</p>
+                            <p class="video-meta">📍 元朗流浮山村屋 • 虎頭蜂馬蜂夜襲沖涼房</p>
                         </div>
-                        <p class="video-desc">九龍城廣播道龍翔苑真實個案：業主飽受「白蟻滅完又嚟」困擾，師傅用澳大利亞 Termatrac T3i 專利微波探測，2 小時全屋無損精準定位門框白蟻大窿，唔使拆牆拆櫃，致力於服務超 10,000+ 戶。揀白蟻公司唔使靠估：睇<a href="/info/blog-34/" style="color:#7dd3fc;text-decoration:underline;text-underline-offset:2px;">【滅白蟻公司邊間好】5 大挑選準則＋T3i 免拆牆探測＋收費對比</a>。</p>
+                        <p class="video-desc">元朗流浮山村屋真實個案：虎頭蜂、馬蜂連日經抽氣扇風口夜襲廁所沖涼房，追查之下惹蜂真凶竟然係洗手間一支<b>法國香水</b>！師傅先堵實風口切斷蜂群退路，再揮專業滅蜂長槍一擊即中，同時端走天花板暗格大細兩個蜂巢。發現蜂蹤切忌自行噴殺蟲水或香水刺激蜂群——即刻搵<a href="/service/wasp/" style="color:#7dd3fc;text-decoration:underline;text-underline-offset:2px;">專業滅黃蜂摘蜂巢</a>師傅處理。</p>
                         <div class="video-cta-row">
                             <a href="/ai/" class="btn-mini btn-mini-ai">🔬 免費 AI 蟲害初步診斷</a>
-                            <a href="https://wa.me/85252821552?text=%E6%88%91%E6%83%B3%E9%A0%90%E7%B4%84Termatrac%20T3i%E5%BE%AE%E6%B3%A2%E7%99%BD%E8%9F%BB%E6%8E%A2%E6%B8%AC" target="_blank" rel="noopener" class="btn-mini btn-mini-wa">💬 WhatsApp 預約 T3i 微波探測</a>
+                            <a href="https://wa.me/85252821552?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E9%A0%90%E7%B4%84%E6%BB%85%E8%9C%82%EF%BC%8F%E6%91%98%E8%9C%82%E5%B7%A2%E6%9C%8D%E5%8B%99" target="_blank" rel="noopener" class="btn-mini btn-mini-wa">💬 WhatsApp 預約 滅蜂處理</a>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
 
         <!-- v9.152 Google 好評汰舊換新（doc《定期「汰舊換新」覆蓋》：首頁維持 3 則覆蓋三大痛點＋12 則徽章；
      去識別化節錄，長評僅節錄大意；不加 AggregateRating 結構化數據） -->
         <section class="container" aria-labelledby="google-reviews-title">
             <div style="max-width:1080px;margin:0 auto;">
                 <h2 id="google-reviews-title" style="text-align:center;font-size:1.3rem;margin:0 0 8px;"><i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google 地圖真人好評 — 客人點講？</h2>
-                <p style="text-align:center;margin:0 auto 14px;" data-v9152="rating-badge-zh"><a href="https://www.google.com/maps/place/%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85/@22.3527242,113.4802203,9z" target="_blank" rel="noopener" style="display:inline-block;background:#fff;border:1px solid var(--border,#e2e8f0);border-radius:999px;padding:7px 16px;font-size:.92rem;font-weight:700;color:var(--text-main);box-shadow:0 2px 8px rgba(0,0,0,.06);text-decoration:none;"><i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> 5.0 <span style="color:#fbbc04;">★★★★★</span>（12 則 Google 真實好評 · 2026-12 核算）</a></p>
+                <p style="text-align:center;margin:0 auto 14px;" data-v9153="rating-badge-zh"><a href="https://www.google.com/search?q=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&ludocid=9096131924400406664#lrd=0x4a4576073b5833c5:0x7e3bf3cab7fa0088,1,,,"
+                   class="google-review-badge js-google-reviews-link"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="直接查看滅蟲師傅 12 則 Google 真實好評">
+                    <span class="g-icon">G</span>
+                    <strong>5.0</strong>
+                    <span class="g-stars">★★★★★</span>
+                    <span>（12 則 Google 真實好評 · 2026-12 核算）</span>
+                    <span class="g-arrow">↗</span>
+                </a></p>
                 <p style="text-align:center;color:var(--text-muted,#8a93a3);font-size:.9rem;margin:0 auto 18px;max-width:760px;">以下節錄自 Google 地圖商家檔案真實評論（去識別化引用；長評僅節錄大意），即時評分與全部 12 則評論請以 Google 地圖為準。</p>
                 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;">
                     <figure style="flex:1 1 300px;max-width:420px;margin:0;background:#fff;border:1px solid var(--border,#e2e8f0);border-left:4px solid #fbbc04;border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05);" data-v9152="review-card-zh-1"><blockquote style="margin:0 0 10px;font-size:.92rem;line-height:1.8;color:var(--text-main);">「村屋老鼠問題一次搞掂，師傅跟進好細心，仲提供<b>中英雙語詳細蟲害報告</b>，屋企同管理處都收貨！」</blockquote><figcaption style="font-size:.82rem;color:var(--text-muted,#8a93a3);"><b style="color:var(--text-main);">Winnie Ng</b> · ★★★★★ · <i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google 評論 · 村屋滅鼠個案</figcaption></figure>
                     <figure style="flex:1 1 300px;max-width:420px;margin:0;background:#fff;border:1px solid var(--border,#e2e8f0);border-left:4px solid #fbbc04;border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05);" data-v9152="review-card-zh-2"><blockquote style="margin:0 0 10px;font-size:.92rem;line-height:1.8;color:var(--text-main);">"Great customer-focused service! Responsive, attentive and gave a clear few quotation. Thank you." <span style="color:var(--text-muted,#8a93a3);">(譯：客戶為本嘅服務好貼心，回應快、好細心，報價清晰。)</span></blockquote><p style="margin:0 0 10px;font-size:.8rem;line-height:1.75;color:var(--text-muted,#8a93a3);border-left:3px solid var(--border,#e2e8f0);padding-left:9px;"><b style="color:var(--text-main);">商家回覆：</b>多謝 Caroline！半山區疑似黃蜂窩個案，我哋好快提供<a href="/service/wasp/" style="color:#059669;font-weight:700;">專業滅蜂窩</a>清晰報價同安全處理方案；需要住宅滅蟲服務，隨時 WhatsApp 我哋。</p><figcaption style="font-size:.82rem;color:var(--text-muted,#8a93a3);"><b style="color:var(--text-main);">Caroline Tsui</b> · ★★★★★ · 2026-11 · <i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google 評論 · 半山區滅蜂窩個案</figcaption></figure>
                     <figure style="flex:1 1 300px;max-width:420px;margin:0;background:#fff;border:1px solid var(--border,#e2e8f0);border-left:4px solid #fbbc04;border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05);" data-v9152="review-card-zh-3"><blockquote style="margin:0 0 10px;font-size:.92rem;line-height:1.8;color:var(--text-main);">「<b>貨比三家後選擇</b>咗佢哋——<b>回應快</b>、<b>收費合理</b>。」</blockquote><figcaption style="font-size:.82rem;color:var(--text-muted,#8a93a3);"><b style="color:var(--text-main);">Joshua Tang</b> · ★★★★★ · <i class="fa-brands fa-google" aria-hidden="true" style="color:#4285F4;"></i> Google 評論 · 大埔富善邨個案</figcaption></figure>
                 </div>
-                <div style="text-align:center;margin-top:16px;">
-                    <a href="https://www.google.com/maps/place/%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85/@22.3527242,113.4802203,9z" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> 查看全部 Google 評價</a>
+                <div class="google-review-footer-cta">
+                    <a href="https://www.google.com/search?q=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&ludocid=9096131924400406664#lrd=0x4a4576073b5833c5:0x7e3bf3cab7fa0088,1,,,"
+                       class="google-review-all-btn js-google-reviews-link"
+                       target="_blank" rel="noopener noreferrer">
+                        <span>查看全部 12 則 Google 真實評價</span>
+                        <span class="btn-subtext">（滿分 5.0 ★ 持續更新）↗</span>
+                    </a>
                 </div>
                 <p style="text-align:center;margin:14px auto 0;font-size:.8rem;line-height:1.8;color:var(--text-muted,#8a93a3);"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> 註冊除蟲公司 · 已申請列入政府物流服務署及康文署供應商名單 · 澳洲 Termatrac T3i 認證操作 · 致力於服務超 10,000+ 戶</p>
             </div>
@@ -1628,17 +1706,17 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
         });
 </script>
     <script>
-    /* v9.9 Facade Pattern：點擊海報先載入 YouTube iframe（慳 800KB-1MB 初始流量，維護首頁秒開） */
+    /* v9.153 流浮山滅蜂卡：點擊海報先載入 YouTube iframe（Facade Pattern，沿用 v9.9 慳流量機制） */
     (function () {
-        var playBtn = document.getElementById('termiteReliefPlay');
+        var playBtn = document.getElementById('laufausanPlay');
         if (!playBtn) return;
         playBtn.addEventListener('click', function () {
-            var card = document.getElementById('termiteReliefCard');
+            var card = document.getElementById('laufausanCard');
             var thumb = card ? card.querySelector('.video-thumb') : null;
             if (!thumb || thumb.querySelector('iframe')) return;
             var iframe = document.createElement('iframe');
-            iframe.src = 'https://www.youtube.com/embed/bKqEejFbn6g?autoplay=1&rel=0&modestbranding=1&playsinline=1';
-            iframe.title = '廣播道龍翔苑白蟻復發救援實錄';
+            iframe.src = 'https://www.youtube.com/embed/nLKNpJ59rdk?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+            iframe.title = '流浮山村屋虎頭蜂馬蜂夜襲實錄：堵風口揮長槍一擊端走大細蜂巢';
             iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
             iframe.allowFullscreen = true;
             iframe.setAttribute('style', 'position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;');
@@ -1699,7 +1777,20 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
     <!-- End v9.60 Cookie Consent Banner -->
 
 
+<!-- v9.153 Google 好評直達（方案A）：手機端自動切換至鎖定 place_id 的商家評價卡片，桌面端原生 href 直開 #lrd 評價彈窗 -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+        const mobileMapsUrl = 'https://www.google.com/maps/search/?api=1&query=%E6%BB%85%E8%9F%B2%E5%B8%AB%E5%82%85&query_place_id=ChIJxTNYOwd2RUoRiAD6t8rzO34';
+        if (isMobile) {
+            document.querySelectorAll('.js-google-reviews-link').forEach(function (link) {
+                link.setAttribute('href', mobileMapsUrl);
+            });
+        }
+    });
+    </script>
     <script src="/assets/js/search.js?v=9.127" defer></script>
+
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e3b28be05e7400cad966a47adefc87e","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

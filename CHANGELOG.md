@@ -1,4 +1,41 @@
-# 修復日誌 (v9.152 — 2026-12-05)
+# 修復日誌 (v9.153 — 2026-12-05)
+
+## v9.153《Google 好評直達評價頁（方案A 雙按鈕）＋首頁第4卡視頻汰換（流浮山滅蜂實錄）》（2026-12-05）
+
+基於 v9.152，按用戶指示「①照文檔方案首頁點擊12則評論直達評價頁面，確保不分流。②將首頁右邊第4個視頻
+（白蟻復發救援實錄）替換為 https://youtube.com/shorts/nLKNpJ59rdk」＋doc《雙按鈕分工與跨裝置自適應策略.docx》執行。
+doc 實錘：舊連結 /place/ 與 /@22.3527242 之間漏掉商家名稱與識別碼→點擊落入空白 Google 地圖搜尋頁（同行廣告截流）。
+
+- 【A 方案A雙按鈕直達（ZH+EN 首頁，doc 一二節原版代碼）】頂部「5.0 ★★★★★（12 則 Google 真實好評 ·
+  2026-12 核算）」徽章與底部按鈕改方案A：原生 href＝google.com/search?q=滅蟲師傅&ludocid=9096131924400406664
+  #lrd=0x4a4576073b5833c5:0x7e3bf3cab7fa0088,1,,,（桌面 1 秒直彈 12 則評價閱讀視窗，保留官網分頁在背景；
+  doc：杜絕空白搜尋頁與同行廣告截流）；底部按鈕文案升級「查看全部 12 則 Google 真實評價（滿分 5.0 ★
+  持續更新）↗」（EN：See all 12 genuine Google reviews），改 .google-review-all-btn 次級按鈕＋
+  .google-review-badge 膠囊徽章 doc CSS（hover 藍框上浮提示可點）；均 target=_blank＋
+  rel="noopener noreferrer"＋js-google-reviews-link 標記
+- 【B 跨裝置自適應（doc 一節三行＋第四節代碼）】三頁（ZH/EN 首頁＋rodent）</body> 前植入 doc 手機
+  自適應腳本：手機 UA→href 自動切換 google.com/maps/search/?api=1&query=滅蟲師傅&query_place_id=
+  ChIJxTNYOwd2RUoRiAD6t8rzO34（鎖定 place_id 商家評價卡片，避免手機瀏覽器摺疊 #lrd 彈窗）；
+  桌面維持原生 #lrd href——iPhone/Android/Windows 100% 鎖定「滅蟲師傅」評價列表
+- 【C 首頁第4卡視頻汰換（ZH+EN）】右下第 4 卡「白蟻復發救援實錄」（bKqEejFbn6g，2026-09 上架）→
+  新視頻 nLKNpJ59rdk《流浮山村屋虎頭蜂馬蜂夜襲廁所沖涼房》（2026-12-04 上架，實抓標題/簡介/上架時間；
+  真凶＝女主人法國香水，堵風口斷退路＋滅蜂長槍一擊端走天花板大細蜂巢）：卡 id termiteRelief→laufausan，
+  新海報 video-hornet-laufausan-{768,600}（YouTube oardefault 1080×1920 原比例），文案/徽章/aria/
+  Facade JS/VideoObject JSON-LD（uploadDate 實抓 2026-12-04T08:35+08:00）全套對應；
+  內鏈 /service/wasp/（EN /en/service/wasp/）＋WhatsApp 預約滅蜂直達——黃蜂長尾流量（蜂窩/虎頭蜂/
+  摘蜂巢）隨新實錄對號入座，配合 Caroline 滅蜂窩好評卡
+- 【D 殘留連結全站歸零】/service/rodent/ 「查看全部 Google 評價」文字鏈同步方案A直達＋js 標記；
+  全站 8 頁（ZH/EN 首頁＋rat-control／commercial／restaurant 中英 6 頁）JSON-LD hasMap
+  由同款空白搜尋 URL→鎖定 place_id 官方 maps/search URL——任何引用角落不再出現空白搜尋頁 URL
+  （rodent 無 hasMap 節點，只修文字鏈）
+- 【E sitemap】實際改動 6 頁 lastmod→2026-12-05（rat-control／en/rat-control／commercial／
+  en/commercial／commercial/restaurant／en/commercial/restaurant；首頁 ZH/EN＋rodent 已是 12-05）；
+  URL 數維持 211
+- 【範圍保護】零 URL 變更、零刪頁；meta title/desc 不動；CSS 版本 ?v=9.151 不變（新增按鈕 CSS 為
+  頁內新增類，不動共用檔）；舊視頻素材 video-termite-relief-* 保留（4 個地區頁仍引用）；
+  v9.152 評論三卡／rodent 好評區不動；tw/gba（v9.145 擱置）不動；Pagefind 全量重建
+
+
 
 ## v9.152《Google 好評汰舊換新＋評分徽章數字升級＋滅鼠專頁對號入座＋自評星標記合規清除》（2026-12-05）
 
