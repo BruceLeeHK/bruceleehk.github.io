@@ -1,4 +1,40 @@
-# 修復日誌 (v9.154 — 2026-12-05)
+# 修復日誌 (v9.155 — 2026-12-06)
+
+## v9.155《手機拇指區單鍵化＋全站 FAQ 排版修復＋NAP 三源統一》（2026-12-06）
+
+基於 v9.154，按用戶四項指示執行：①首頁（致電＋拍照傳圖）雙鈕手機錯位擋住 AI 諮詢→刪除左邊
+「立即致電 52821552」只留 WhatsApp 拍照傳圖，分類頁同步；②頁尾 電話：52821552｜地址：
+新界荔景邨工場大廈 保持不變，JSON-LD NAP 與谷歌地圖／YouTube 對齊；③其他頁面引流 WhatsApp
+諮詢／報價，手機瀏覽絲滑；④blog-4 FAQ 標籤嵌套＋CSS 缺失排版 Bug（每題三行＋雙箭咀）按
+《標籤嵌套與 CSS 樣式缺失造成的排版 Bug.docx》全站排查修復。
+
+- 【A 手機拇指區單鍵化（208 頁）】.mobile-thumb-zone 刪除左鈕「立即致電 52821552」
+  （EN：Call 52821552，thumb-call 元素含 data-v9151 標記整體移除，另清 106 條頁內 inline 死規則）→
+  只留 WhatsApp「拍照傳圖・免費 AI 鑑定報價」（wa.me 預填訊息）全寬單鍵；舊版 WA 錨點 104 頁
+  補 target="_blank" rel="noopener noreferrer"（與其餘 104 頁一致，外部連結安全規範統一）；
+  拇指區高度回落→首頁 .floating-ai（bottom:90px）不再被擋，AI 諮詢入口恢復；bruceleehk.css
+  刪除 .thumb-call 規則；致電功能保留於頁尾資訊行 tel:+85252821552（不變）；tw/gba 不動
+- 【B 全站 FAQ 排版修復（docx 三大成因 CSS 一次過解決，114 頁 637 題受惠）】bruceleehk.css 新增
+  v9.155 共用區塊：.faq-item 卡片（框線／圓角／overflow／展開綠框＋陰影）、.faq-question flex
+  單行（list-style:none＋::-webkit-details-marker／::marker 隱藏預設黑三角→杜絕雙箭咀）、
+  .faq-question h3 中性化（margin:0＋font:inherit＋flex:1——塊級標題不再把問題擠成三行，
+  保留 h3 標題語義與 SEO 大綱，零 markup churn）、.faq-arrow 展開旋轉 180° 轉綠、
+  .faq-answer 內距＋分隔線；受惠＝66 頁完全無樣式頁（info/blog-4、service/*、rat-control/*、
+  districts/* 十八區＋樞紐、overseas-landlord、wasp-nest 等，即 docx 實錘同款）＋48 頁既有
+  inline 樣式頁零覆蓋（inline 後載入優先，僅補缺）；22 頁商業 .faq-x 系統（fnb 等）樣式齊全
+  不受影響；sc／tw／gba 獨立樣式不動
+- 【C NAP 三源統一（55 頁 JSON-LD）】telephone 全站 52 處「+852-5282-1552」→「+85252821552」
+  （districts 十八區＋樞紐＋rat-control 中英全數），與頁尾 tel:+85252821552 一致；
+  en/index＋en/overseas-landlord JSON-LD PostalAddress 英文譯名→主流格式（香港／新界／
+  荔景邨工場大廈／HK，與其餘 209 頁及谷歌地圖商家檔案一致）；sc 頁「新界荔景邨工场大厦」→
+  「荔景邨工場大廈」；頁尾可見資訊行（ZH 電話：52821552｜地址：新界荔景邨工場大廈／
+  EN Tel: 52821552｜Address: Lai King Estate Factory Building, N.T.）保持不變
+- 【D 快取與 sitemap】bruceleehk.css?v=9.151→9.155（210 頁強制刷新）；sitemap 211 URL
+  lastmod 全數→2026-12-06；零 URL 變更、零刪頁；meta title/desc 不動
+- 【E 驗證】validate_v9155 全量斷言（thumb-call 歸零／拇指區單鍵結構／FAQ 樣式在場＋h3 保留／
+  NAP 集合唯一／ld+json 全站解析／sitemap 211×12-06／紅線回歸 v9.144-154）
+
+
 
 ## v9.154《流浮山滅蜂實錄文案實況修正：蜂巢位置 天花板暗格→外墻冷氣機底部》（2026-12-05）
 

@@ -303,8 +303,63 @@ footer {
     gap: 6px;
     min-width: 0;
 }
-.thumb-call { background: var(--tech-blue); color: #fff; }
 .thumb-wa { background: var(--whatsapp); color: #fff; }
+
+/* ---------- FAQ 卡片式摺疊（v9.155 全站共用） ----------
+   修復 docx《標籤嵌套與 CSS 樣式缺失造成的排版 Bug》三大成因：
+   ①details 預設黑三角未隱藏→與 .faq-arrow 雙箭咀衝突 ②<summary> 內塊級 h3 擠成三行
+   ③缺卡片框線／內距——本組樣式單類低優先級，頁面既有 inline FAQ 樣式（後載入）零覆蓋；
+   保留 h3 標題語義（SEO 大綱），只做排版中性化 */
+.faq-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.faq-item[open] {
+    border-color: #10b981;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.08);
+}
+.faq-question {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #0f172a;
+    cursor: pointer;
+    user-select: none;
+}
+.faq-question::-webkit-details-marker { display: none; }
+.faq-question::marker { content: ""; display: none; }
+.faq-question:hover { background-color: #f8fafc; }
+.faq-question h3 {
+    margin: 0;
+    font: inherit;
+    flex: 1;
+    min-width: 0;
+}
+.faq-question .faq-arrow {
+    transition: transform 0.25s ease;
+    flex-shrink: 0;
+}
+.faq-item[open] .faq-arrow {
+    transform: rotate(180deg);
+    color: #10b981;
+}
+.faq-answer {
+    padding: 0 18px 16px;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: #334155;
+    border-top: 1px solid #f1f5f9;
+}
+.faq-answer p { margin: 12px 0 0; }
 
 /* ---------- Floating AI Assistant (Homepage only) ---------- */
 .floating-ai {
