@@ -1,4 +1,24 @@
-# 修復日誌 (v9.153 — 2026-12-05)
+# 修復日誌 (v9.154 — 2026-12-05)
+
+## v9.154《流浮山滅蜂實錄文案實況修正：蜂巢位置 天花板暗格→外墻冷氣機底部》（2026-12-05）
+
+基於 v9.153，按用戶指示「同時端走天花板暗格大細兩個蜂巢。修改為：同時端走外墻冷氣機底部大細兩個蜂巢。」執行。
+實況：本片（nLKNpJ59rdk）蜂巢真實位置＝外墻冷氣機底部（大細兩個），非天花板暗格——描述與畫面對齊，
+維持零杜攢原則；用戶原文逐字（墻＝U+58BB）。
+
+- 【A ZH 首頁 3 處】第4卡（laufausanCard）video-desc＋img alt＋VideoObject JSON-LD description：
+  「同時端走天花板暗格大細兩個蜂巢。」→「同時端走外墻冷氣機底部大細兩個蜂巢。」；
+  alt「一擊端走天花板大細蜂巢」→「一擊端走外墻冷氣機底部大細蜂巢」
+- 【B EN 首頁同步 3 處】en/index.html 同卡 desc/alt/JSON-LD：inside the ceiling cavity →
+  at the base of the air-conditioner unit on the external wall；alt two ceiling nests →
+  two nests at the base of the external-wall AC unit
+- 【C 不動清單】視頻本體 nLKNpJ59rdk／海報／uploadDate／卡序／CTA／meta title/desc／CSS 版本
+  ?v=9.151／sitemap（首頁 lastmod 已是 2026-12-05，211 URL 不變）／CHANGELOG 歷史條目不回寫；
+  tw/gba（v9.145 擱置）不動；Pagefind 全量重建
+- 【D 驗證】validate_v9154 全量斷言（新舊文案計數／兩頁原檔差分比對僅 6 處變更／ld+json 解析／
+  sitemap 211／紅線回歸）
+
+
 
 ## v9.153《Google 好評直達評價頁（方案A 雙按鈕）＋首頁第4卡視頻汰換（流浮山滅蜂實錄）》（2026-12-05）
 
