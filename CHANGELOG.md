@@ -1,4 +1,34 @@
-# 修復日誌 (v9.155 — 2026-12-06)
+# 修復日誌 (v9.156 — 2026-12-06)
+
+## v9.156《手機版 CSS 橫向溢位修復：首頁視頻區閉合標籤斷裂治本＋全站防溢位防護》（2026-12-06）
+
+基於 v9.155，按用戶指示「解決首頁手機版 CSS 排版溢位問題，參此文檔建議重新優化首頁」＋
+doc《手機版 CSS 排版溢位.docx》執行。agent-browser 390px 視口實測重現：docW=644 vs innerW=390
+（溢位 254px）——底部 WhatsApp 綠鍵右側截斷、右滑大片空白、.floating-ai 跟隨佈局視口跑偏，與 doc 截圖逐一對號。
+
+- 【A 治本：視頻區閉合標籤斷裂（ZH+EN 首頁）】v9.153 汰換第 4 卡時僅閉合了 laufausanCard 卡片本身，
+  video-grid／video-section／section（video-title）三層閉合缺失→後續 10 個 section（Google 好評／
+  rat-hub／ai-cta／district-band／guide-band／estate／ipm／滅蟲知識站…）全部誤嵌 video-grid
+  （display:flex 容器）；知識站 repeat(auto-fit,minmax(260px,1fr)) 在 flex 子項 intrinsic 寬度
+  計算下固定為 3×260=808px，把頁面撐到 898px。補回 </div></div></section> 三行閉合（帶
+  v9.156 標記註釋），全部 section 解放回正常 block 文檔流，知識站 grid 恢復響應式單欄；
+  en/index.html 同構斷裂同步修復（自訂 check_tag_balance.py 全站 219 頁掃描實錘僅此兩頁）
+- 【B doc §1 全站防溢位】bruceleehk.css 新增 html,body{max-width:100%;overflow-x:hidden}
+  （box-sizing:border-box 既有 Reset 已覆蓋）——鎖死未來任何元素超寬造成的橫向滾動；
+  治標＋治本雙保險
+- 【C doc §2 底部 CTA 絕對居中】.thumb-btn 加 max-width:480px+margin:0 auto——小屏全寬自適應、
+  ≥504px 屏綠鍵限寬居中（白條全寬設計不變）；.mobile-thumb-zone 既有 left:0/right:0+
+  border-box 無溢位風險；doc 示意 class .mobile-sticky-cta 已映射實際 .thumb-btn
+- 【D doc §3 AI 浮動圖標】.floating-ai 維持 v9.155 調校（bottom:90px 在拇指區實高約 64px
+  正上方、right:20px）——溢位治本後 right 對齊自然恢復，不重複調校
+- 【E doc §4】body padding-bottom:75px 已預留拇指區高度，保留不動
+- 【F 快取與 sitemap】bruceleehk.css?v=9.155→9.156（全站強制刷新）；sitemap / 與 /en/
+  lastmod→2026-12-06；零 URL 變更、零刪頁；meta title/desc 不動
+- 【G 範圍保護】tw/gba（v9.145 擱置）不動——其 <style> 置於 </head> 後為 v9.145 遺留寫法，
+  瀏覽器容錯渲染正常，記錄在案不修改；舊版閉合缺口僅首頁 ZH/EN 兩頁，其餘 217 頁標籤平衡
+- 【H 驗證】validate_v9.156 全量斷言（閉合標籤在場＋video-grid 嵌套歸零／防溢位規則在場／
+  thumb-btn 限寬在場／CSS 版本升級／sitemap lastmod／ld+json 全站解析／紅線回歸 v9.144-155）；
+  agent-browser 390px 視口複測 docW==innerW==390
 
 ## v9.155《手機拇指區單鍵化＋全站 FAQ 排版修復＋NAP 三源統一》（2026-12-06）
 
