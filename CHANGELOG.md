@@ -1,4 +1,44 @@
-# 修復日誌 (v9.157 — 2026-12-06)
+# 修復日誌 (v9.158 — 2026-12-06)
+
+## v9.158《blog-4 對照表跟進保養欄＋全站頁尾滅鼠連結收斂＋複製殘留前置檢查器》（2026-12-06）
+
+基於 v9.157，按用戶三項建議執行：①同類「複製殘留」主動排查——「H2 文本與 H1 重複」
+自動化檢查納入 validate 前置；②blog-4 對照表加「跟進保養」欄（數據以各 /service/*
+專頁口徑為準）；③「滅鼠收費速查」頁尾連結站點級收斂——統一改鏈 /service/rodent/
+並保留 rat-control。
+
+- 【A ZH blog-4 對照表加欄】v9.140 對照表加第 5 欄「跟進保養」：曱甴／螞蟻（蟑螂屋監測
+  跟進；長效保養合約按年約——cockroach 專頁口徑）、老鼠（封堵工程包保養期，期內同位
+  鼠蹤免費補封——rodent 專頁口徑）、白蟻（保養期覆查＋T3i 複測報告——termite 專頁口徑）、
+  床蝨（60 日兩次免費覆檢（已包含）——flea 專頁口徑）、蚊／跳蚤（按個案於書面報價列明——
+  無專頁，blog-4 FAQ 既有口徑）、食肆／寫字樓（IPM 年約含定期巡視＋跟進處理——commercial
+  口徑）＋note 補「跟進保養欄按各服務專頁口徑撮要」——零杜撰，全部為站內既有文案撮要；
+  數字／方案欄／服務鏈原樣不動
+- 【B EN 同構加欄】第 5 欄「Follow-up Warranty」五行人譯（monitor-trap follow-up／
+  proofing warranty／warranty re-inspections with T3i reports／2 free follow-ups within
+  60 days／stated in written quote）＋note 補說明
+- 【C 全站頁尾滅鼠連結收斂（104 頁）】「滅鼠收費速查」href /rat-control/ → /service/rodent/
+  （帶 data-v9158="footer-rodent" 標記；錨文本保留「滅鼠收費速查」不變）——滅鼠收費
+  關鍵詞錨集中指向服務金頁（頁內含 HK$1,500–$3,800 價目區），全站滅鼠類頁尾錨單一目標；
+  rat-control 主頁＋5 區頁全數保留，頁尾外內文入鏈 45 條＋十八區樞紐互鏈＋sitemap 收錄，
+  非孤島；EN 版頁尾本無此連結（/en/service/rodent/ 為 716B 空殼頁不宜承接，EN 維持
+  /en/rat-control/ 樞紐引流不動）；tw/gba/sc/admin 擱置板塊 4 頁不動
+- 【D 複製殘留前置檢查器 check_hygiene_v9158.py】按用戶指示實現「H2 文本與 H1 重複」
+  自動化檢查，經全站 219 頁＋v9.156 舊包回溯校準為五層：L1 H1 唯一性（硬）／L2 結構
+  唯一性（硬——article-card/section/content 各≤1，防整段重複貼入）／L3 H2==H1 白名單
+  基線（硬——35 頁 blog 模板原生實錄 ZH17＋EN18，baseline 外新命中即殘留警號）／
+  L4 跨頁內文指紋 Jaccard>0.55（報告）／L5 編號序列標題與 H1 零交集（硬——誤貼文形態
+  特徵，1 頁良性白名單）。校準結論：blog-4 舊案元素指紋與正常 blog 頁完全一致（雙殼
+  結構為模板原生），H2==H1 亦屬模板原生——真正可判別訊號為 L5（舊案白蟻文
+  「一、點樣精準檢查白蟻？／二、專業點樣治理白蟻？／三、行業小貼士」精準命中，
+  現站 219 頁僅 1 頁良性）；檢查器已驗證對殘留案具回溯捕獲力；validate 起列為前置步驟
+- 【E 範圍保護】零 URL 變更、零刪頁、零站內新檔（檢查器為 scripts 工具）；meta title/
+  desc 不動；v9.140 對照表數字／方案欄／服務鏈原樣；FAQ 四題（v9.155）不動；sitemap
+  211×lastmod 與 Article dateModified 維持 2026-12-06 當天值；共用 CSS 零變更（版本號
+  維持 9.156）；rat-control 六頁、tw/gba/sc 不動
+- 【F 驗證】validate_v9.158 全量斷言（對照表五欄＋保養口徑逐項＋104 頁收斂在場＋頁尾
+  /rat-control/ 歸零＋rat-control 六頁保留＋非孤島入鏈≥40＋前置檢查器五層＋sitemap／
+  ld+json／紅線回歸 v9.144-157）；agent-browser 移動端＋桌面端渲染複檢
 
 ## v9.157《blog-4 下半部修復：白蟻舊文誤貼清除＋真正的收費級距與報價說明＋頁尾滅鼠連結收斂》（2026-12-06）
 
