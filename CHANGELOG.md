@@ -1,4 +1,39 @@
-# 修復日誌 (v9.158 — 2026-12-06)
+# 修復日誌 (v9.159 — 2026-12-08)
+
+## v9.159《床蝨單次服務口徑全站同步＋flea 現場實拍媒體組》（2026-12-08）
+
+基於 v9.158，按用戶三項指令：①flea 頁「床蝨藏匿位實拍」圖換成 2 張現場相＋1 條 1 秒
+現場短片；②滅蝨 FAQ 收費答案改為新口徑——床蝨／木蝨以單次服務性質，不設完工後免費
+跟進和保養，以實際相片 WhatsApp 報價為準；③檢查其他頁面並同步更新。
+
+- 【A/B flea ZH＋EN 媒體替換】原 bed-bug-mattress-seam-closeup-signs-hk.jpg 單圖
+  → fehb-media 三欄媒體組（桌面三欄／≤640px 單欄，data-v9159="flea-media"）：
+  ①地板蝨蹤標記實拍 ②梳化罅隙標記實拍（900×1200，142KB/164KB）③床蝨現場紀錄短片
+  （h264 去音軌 30fps 52KB＋首格 poster 14KB，assets/video/ 新目錄，_headers 加
+  /assets/video/* 一年 immutable 快取）；影片 controls muted playsinline preload=
+  metadata；舊圖保留（blog-22 等仍在用）；共用 CSS 零變更（媒體組 CSS 為頁內 inline）
+- 【A/B flea 全頁新口徑】meta desc×3／og／twitter／JSON-LD Offer／FAQ 三題（FAQ＋
+  JSON-LD 成對）／hero badge＋副文／geo-answer／四步流程步驟4／床腳偵測器／孵化窗口
+  工具卡／價目表（全單位行去「＋兩次覆檢」、刪「覆檢跟進」行、note 改相片報價口徑）/
+  防伏貼士／why-us 第三項——60 日免費覆檢／售後保養期表述全頁歸零；用戶指定 FAQ 文案
+  原文落地（後→後 繁體正字、WhatsApp 前後加空格依站內排版慣例）
+- 【C-H 內容頁同步】blog-4（v9.158 對照表床蝨保養格→「單次服務（不設完工後免費跟進
+  和保養）」＋跟進期 FAQ＋床蝨段落，ZH/EN）、blog-5 JSON-LD（ZH/EN）、blog-32（檢查5
+  ＋場景表＋保養 FAQ，ZH/EN）、blog-38 全頁（meta/keywords/hero tag/AI摘要/對比表/
+  收費表/準則②/流程/CTA/三題FAQ，ZH 19 處＋EN 21 處）、blog-30/29/28（對症方法句／
+  卵表處理欄／正文，ZH/EN）、blog-3（保養期教學示例中立化：白蟻保留年度合約示例，床蝨
+  改為「問清楚單次服務定含跟進」，ZH/EN＋JSON-LD）、blog-1 EN（保養示例去床蝨）
+- 【I-M 板塊同步】services 床蝨卡 li＋note＋導語（ZH/EN）、wasp-nest＋service/wasp/
+  cockroach/termite 交叉服務卡（ZH 4 頁＋EN 4 頁）、overseas-landlord（服務卡＋個案
+  敘述）、blog-10（遙距驗收句，ZH/EN）、info hub blog-38 卡、commercial/hotel（JSON-LD
+  ＋服務卡＋價目表，ZH/EN）、districts 深水埗／油尖旺／西貢（床蝨 FAQ＋JSON-LD 成對
+  ＋正文＋個案，ZH/EN）——曱甴 30 日覆檢、白蟻保養期、老鼠保養期、月費保養等其他蟲種
+  口徑全部不動；tw/gba/sc 擱置板塊不動
+- 【N 資料層】sitemap 變更頁 lastmod → 2026-12-08（44 URL，其餘維持 12-06）；blog
+  dateModified → 2026-12-08；_headers 新增 /assets/video/* 快取規則
+- 【O 驗證】validate_v9.159 全量斷言：flea 兩頁 60 日／follow-up 殘留歸零＋新媒體組＋
+  新口徑在場＋43 頁舊口徑歸零抽查＋blog-4 五欄結構＋sitemap 211×（44×12-08＋167×12-06）
+  ＋ld+json 可解析＋紅線回歸 v9.144-158＋check_hygiene_v9158 前置；agent-browser 渲染複檢
 
 ## v9.158《blog-4 對照表跟進保養欄＋全站頁尾滅鼠連結收斂＋複製殘留前置檢查器》（2026-12-06）
 
