@@ -32,6 +32,19 @@
     <meta name="twitter:image" content="https://bruceleehk.com/assets/img/og-cover.jpg">
 
     <link rel="stylesheet" href="/assets/css/bruceleehk.css?v=9.156">
+    <style data-v9161="toc-css">
+/* v9.161 文章錨點目錄（Google Jump-to Sitelinks）— doc《頁面內錨點跳轉連結》§1 配套樣式 */
+.article-toc{background-color:var(--light-bg);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:10px;padding:16px 20px;margin:20px 0 28px;}
+.article-toc .toc-title{font-weight:700;font-size:15px;color:var(--dark-bg);margin-bottom:10px;}
+.article-toc ul{margin:0;padding-left:20px;}
+.article-toc li{margin-bottom:6px;}
+.article-toc a{color:var(--primary-dark);font-weight:600;text-decoration:none;font-size:14.5px;}
+.article-toc a:hover{text-decoration:underline;}
+@media(max-width:640px){.article-toc{padding:13px 15px;margin:16px 0 22px;}.article-toc a{font-size:14px;}}
+/* 錨點跳轉預留 sticky header 高度，標題不被頂欄遮住（doc §1 配套） */
+main h2[id],main h3[id]{scroll-margin-top:92px;}
+    </style>
+
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
@@ -1009,6 +1022,20 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
             </div>
         </section>
 
+        <!-- v9.161 blog-4 EN TOC container (same 920px width as the v9140 card) -->
+<div style="max-width:920px;margin:20px auto 28px;padding:0 16px;">
+<!-- v9.161 In-article anchor TOC (Google Jump-to Sitelinks) — doc §1 -->
+<nav class="article-toc" aria-label="Article contents" data-v9161="blog4-en-toc">
+<div class="toc-title">📑 In This Guide (Tap to Jump)</div>
+
+
+<ul>
+<li><a href="#v9140-price-title">2026 Pest Control Price Comparison (Starting Prices &amp; Treatment Plans)</a></li>
+<li><a href="#blog4-levels">Per-Pest Price Ranges &amp; Quoting Guide (2026)</a></li>
+</ul>
+</nav>
+</div>
+
         <!-- v9.140 pest control price comparison table -->
 <style>
 .v9140-price-card{max-width:920px;margin:26px auto 4px;padding:0 16px}
@@ -1046,7 +1073,7 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
           <span class="blog-article-category">Pricing Guide</span>
           <span class="blog-article-date">December 2026</span>
         </div>
-        <h2>Per-Pest Price Ranges &amp; Quoting Guide (2026)</h2>
+        <h2 id="blog4-levels">Per-Pest Price Ranges &amp; Quoting Guide (2026)</h2>
         <div class="blog-article-content">
           <p>The comparison table above is the <strong>starting-price overview</strong> — real quoting is never guesswork, and each pest type has a clear cost structure. Below we break it down pest by pest: what the fee covers, when the price goes up, and how follow-up care is counted, so you know exactly what a fair quote looks like before you call.</p>
 

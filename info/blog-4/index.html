@@ -33,6 +33,19 @@
     <meta name="twitter:image" content="https://bruceleehk.com/assets/img/og-cover.jpg">
 
     <link rel="stylesheet" href="/assets/css/bruceleehk.css?v=9.156">
+    <style data-v9161="toc-css">
+/* v9.161 文章錨點目錄（Google Jump-to Sitelinks）— doc《頁面內錨點跳轉連結》§1 配套樣式 */
+.article-toc{background-color:var(--light-bg);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:10px;padding:16px 20px;margin:20px 0 28px;}
+.article-toc .toc-title{font-weight:700;font-size:15px;color:var(--dark-bg);margin-bottom:10px;}
+.article-toc ul{margin:0;padding-left:20px;}
+.article-toc li{margin-bottom:6px;}
+.article-toc a{color:var(--primary-dark);font-weight:600;text-decoration:none;font-size:14.5px;}
+.article-toc a:hover{text-decoration:underline;}
+@media(max-width:640px){.article-toc{padding:13px 15px;margin:16px 0 22px;}.article-toc a{font-size:14px;}}
+/* 錨點跳轉預留 sticky header 高度，標題不被頂欄遮住（doc §1 配套） */
+main h2[id],main h3[id]{scroll-margin-top:92px;}
+    </style>
+
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
@@ -1010,6 +1023,21 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
             </div>
         </section>
 
+        <!-- v9.161 blog-4 目錄容器（與 v9140 對照卡同寬 920px） -->
+<div style="max-width:920px;margin:20px auto 28px;padding:0 16px;">
+<!-- v9.161 文章錨點目錄（Google Jump-to Sitelinks 膠囊推薦）— doc《頁面內錨點跳轉連結》§1 -->
+<nav class="article-toc" aria-label="文章目錄" data-v9161="blog4-zh-toc">
+<div class="toc-title">📑 本文重點目錄（點擊快速跳轉）</div>
+
+
+<ul>
+<li><a href="#v9140-price-title">各類害蟲起步價與施工方案對照表（2026）</a></li>
+<li><a href="#blog4-faq">❓ 滅蟲公司收費常見問題 FAQ</a></li>
+<li><a href="#blog4-levels">各類害蟲收費級距與報價說明（2026）</a></li>
+</ul>
+</nav>
+</div>
+
         <!-- v9.140 各類害蟲起步價與施工方案對照表 -->
 <style>
 .v9140-price-card{max-width:920px;margin:26px auto 4px;padding:0 16px}
@@ -1036,7 +1064,7 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
 </table>
 <p class="v9140-price-note">價目為最基本家居個案嘅市場參考起步價，實際報價按單位面積、蟲患嚴重程度同施工次數而定，以勘察後書面報價為準。完整按呎數收費級距，見<a href="/info/blog-12/">2026 家居滅蟲價錢級距表</a>及<a href="/info/blog-7/">收費計算攻略</a>。跟進保養欄按各服務專頁口徑撮要，實際以勘察後書面報價列明。</p>
 <div data-v9149="blog4-zh-faq" style="margin:18px 0 6px;">
-<h2 style="font-size:1.18rem;margin:0 0 10px;">❓ 滅蟲公司收費常見問題 FAQ</h2>
+<h2 id="blog4-faq" style="font-size:1.18rem;margin:0 0 10px;">❓ 滅蟲公司收費常見問題 FAQ</h2>
 <details class="faq-item" open><summary class="faq-question"><h3><i class="fa-solid fa-circle-dot" aria-hidden="true"></i> 點解唔同滅蟲公司收費相差咁大？</h3><i class="fa-solid fa-chevron-down faq-arrow" aria-hidden="true"></i></summary><div class="faq-answer"><p>收費視乎單位面積、蟲種、蟲患嚴重程度同施工工程量：例如白蟻要微波探測＋灌注或誘殺系統、老鼠要排查鼠路＋設陷阱佈陣＋封堵工程、床蝨要高溫蒸氣多點處理，成本結構完全唔同。報價遠低於行情嘅個案，好多時之後會「藥費另計」「按次加收」——記住要求列明服務項目同跟進保養嘅書面報價，先唔會中伏。</p></div></details>
 <details class="faq-item"><summary class="faq-question"><h3><i class="fa-solid fa-circle-dot" aria-hidden="true"></i> 施工後有跟進期嗎？</h3><i class="fa-solid fa-chevron-down faq-arrow" aria-hidden="true"></i></summary><div class="faq-answer"><p>有——白蟻防治工程保養期內免費覆查跟進；防鼠封堵工程包保養期，保養期內同一位置老鼠再度入侵免費覆查補封；床蝨／木蝨以單次服務性質提供，不設完工後免費跟進和保養。實際跟進期按服務類別喺書面報價列明。</p></div></details>
 <details class="faq-item"><summary class="faq-question"><h3><i class="fa-solid fa-circle-dot" aria-hidden="true"></i> 住宅同食肆／寫字樓收費有咩分別？</h3><i class="fa-solid fa-chevron-down faq-arrow" aria-hidden="true"></i></summary><div class="faq-answer"><p>商業場所（食肆、寫字樓、倉庫等）按面積、蟲害風險同衞生要求定制 IPM 方案，一般包含定期巡視、監測報告同跟進處理，實地勘察後按次或按年約書面報價；家居個案多以單次或短期跟進計算。兩者一律明碼實價、勘察後報價。</p></div></details>
@@ -1054,7 +1082,7 @@ if(c&&c.v==='granted'&&!window.__blhGtmLoaded){window.__blhGtmLoaded=true;(funct
           <span class="blog-article-category">收費指南</span>
           <span class="blog-article-date">2026年12月</span>
         </div>
-        <h2>各類害蟲收費級距與報價說明（2026）</h2>
+        <h2 id="blog4-levels">各類害蟲收費級距與報價說明（2026）</h2>
         <div class="blog-article-content">
           <p>上方對照表係<strong>起步價速覽</strong>——師傅出更收費唔靠估，每種害蟲嘅收費結構其實好清晰。下面逐種蟲拆開講：收費包括啲乜、邊啲情況會升級、跟進保養點計，等你在攞報價之前心裡有數，唔會比「超低價」口頭宣傳誤導。</p>
 

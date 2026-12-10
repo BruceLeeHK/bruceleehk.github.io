@@ -1,4 +1,32 @@
-# 修復日誌 (v9.160 — 2026-12-10)
+# 修復日誌 (v9.161 — 2026-12-10)
+
+## v9.161《文章錨點目錄 Jump-to Sitelinks＋WebSite 品牌名結構化數據》（2026-12-10）
+
+基於 v9.160，按 doc《頁面內錨點跳轉連結》優化建議執行：無痕搜「滅蟲收費」時，
+競品「滅蟲職人」下方出現「影響滅蟲公司收費的五大因素」「選擇滅蟲公司要注意什麼」
+膠囊推薦連結——本版讓「滅蟲師傅」文章同樣觸發此展示，目標大幅提升點擊量（CTR +15–30%）。
+
+- 【blog-12 ZH（家居滅蟲預算指南，SERP 截圖主角）】導言下新增「📑 本文重點目錄（點擊快速跳轉）」
+  錨點目錄（doc §1 四項：#price-table／#cost-factors／#avoid-traps／#quote-steps）；
+  四節標題 doc 化對齊競品膠囊搜詞：「一、2026 香港各類害蟲滅蟲收費價目表」「二、影響滅蟲公司收費的
+  5 大因素」「五、選擇滅蟲公司要注意什麼？5 大防伏指標」「九、點樣攞到明碼實價書面報價？」；
+  文章卡 H2 與 H1 同文問題一併修復 →「香港滅蟲公司收費標準與揀選指南（2026）」（v9.158 遺留建議）
+- 【blog-12 二節內容對齊】「四大成本構成」→「五大成本構成」，補第 5 項「蟲患種類與嚴重程度」
+  （EN 同步 five cost components＋Pest type & severity），標題與正文數字一致
+- 【blog-31 ZH/EN（滅鼠公司邊間好，doc 點名）】目錄 4 項：#rat-price 收費參考／#rat-ipm 傳統放藥
+  vs IPM／#rat-pick 揀選防伏指標（既有 H2）／#rat-faq FAQ
+- 【blog-4 ZH/EN（收費總表樞紐）】目錄：#v9140-price-title 對照表／#blog4-faq FAQ（ZH）／
+  #blog4-levels 級距說明；blog-4 EN 無 FAQ 區塊故為 2 項
+- 【配套 CSS（doc §1）】6 頁頁內 .article-toc 樣式（色板換站內 Design Tokens）＋
+  main h2/h3[id] scroll-margin-top:92px（sticky header 不遮標題）；scroll-behavior:smooth 既有
+- 【WebSite 結構化數據（doc §2）】首頁 WebSite name「滅蟲師傅 Pest Control Master」→「滅蟲師傅」，
+  alternateName 補「滅蟲師傅 Pest Control Master」「Cedars Ltd.」（原有別名保留）；
+  og:site_name 既有品牌全稱不動，無需新增
+- 【實現說明】站內慣例段落標題為 H3（blog-4 對照卡 H2 除外）——id 錨點加於 H3，
+  Google Jump-to 提取對象為標題文字與錨點結構，不限 H2 層級；保持層級避免全站視覺回歸
+- 【sitemap／CHANGELOG】lastmod 已為 2026-12-10（與 v9.160 同日）無需變更；v9.161 置頂
+
+
 
 ## v9.160《頁尾社交組更新 Threads／IG／YT／WA 直通＋blog-47 藥材甲煙草甲個案上架》（2026-12-10）
 
