@@ -1,4 +1,32 @@
-# 修復日誌 (v9.159 — 2026-12-08)
+# 修復日誌 (v9.160 — 2026-12-10)
+
+## v9.160《頁尾社交組更新 Threads／IG／YT／WA 直通＋blog-47 藥材甲煙草甲個案上架》（2026-12-10）
+
+基於 v9.159，按用戶五項指令執行。
+
+- 【頁尾社交組全站同步（213 頁）】①X 圖標＋連結 → Threads（官方 Font Awesome threads SVG，viewBox 448，
+  連結 https://www.threads.com/@bruceleehk_com，aria-label/title 同步改 Threads；404 頁 fa-x-twitter→fa-threads）
+  ②YouTube → https://www.youtube.com/@bruceleehk_com ③WhatsApp 頻道 → https://wa.me/85252821552
+  ④Instagram → https://www.instagram.com/bruceleehk_com；JSON-LD sameAs（LocalBusiness＋Organization）一併同步，
+  舊 4 條社交 URL 全站歸零
+- 【blog-47 ZH】《【師傅出更】鴨脷洲業主客廳驚現會飛不明甲蟲！AI＋顯微鏡雙重鑑證「藥材甲／煙草甲」＋
+  分批誘捕斷尾實錄》：hero 三徽章＋AI 摘要直接答案＋五節正文（晨早報料／AI 80% 判斷／顯微鏡求真／
+  三步源頭防禦／處理禁忌）＋FAQ 6 條＋CTA（AI 診斷＋WhatsApp）＋延伸閱讀（blog-44/30/4/45）；
+  BreadcrumbList/BlogPosting/FAQPage JSON-LD ×3；articleSection 師傅出更
+- 【blog-47 EN】en/info/blog-47/ 全文翻譯版（inLanguage en；CTA 導向 /en/ai/）
+- 【私隱去識別化】4 張 WhatsApp 截圖（docx 內嵌）中 5 處客戶代號「YKF 甲蟲」以黑色矩形遮蔽
+  （沿 blog-45「客戶名稱已遮蔽以保障私隱」慣例，media_v9160.py 自動偵測 teal 文字簇＋覆查歸零）
+- 【圖片甲蟲 SEO 檔名】ap-lei-chau-living-room-beetle-whatsapp-inquiry-night-flying.jpg／
+  living-room-beetle-source-unknown-drugstore-cigarette-beetle-chat.jpg／
+  microscope-drugstore-cigarette-beetle-antenna-body-structure.jpg（og:image）／
+  drugstore-cigarette-beetle-batch-trapping-insect-screen-plan.jpg（PNG→JPG q87-90）
+- 【零杜撰】個案時間軸（11-13 晨早 8:40 報料／AI 80% 判斷／11-26 顯微鏡影片／11-27 方案＋晚上 7 點上門）、
+  對話引述、AI 80% 可靠度全部出自 docx 與截圖；不杜撰甲蟲治理收費數字——收費口徑沿 v9.159
+  「以實際相片 WhatsApp 報價為準」
+- 【hub＋sitemap】info/index.html 與 en/info/index.html 新增 blog-47 卡片；
+  sitemap lastmod 全站 → 2026-12-10 並 +2 URL→213；CHANGELOG v9.160 置頂
+
+
 
 ## v9.159《床蝨單次服務口徑全站同步＋flea 現場實拍媒體組》（2026-12-08）
 
