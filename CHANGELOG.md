@@ -1,5 +1,38 @@
-# 修復日誌 (v9.161 — 2026-12-10)
+# 修復日誌 (v9.162 — 2026-12-11)
 
+## v9.162《「24小時滅鼠」Meta CTR 突破＋三頁去自相殘殺》（2026-12-11）
+
+基於 v9.161，按 doc《24小時滅鼠》優化建議執行。GSC「網頁」報表顯示 /rat-control/（曝光 17・排名 12.9）、
+/service/rodent/（曝光 7・排名 22.6）、/info/blog-31/（曝光 1・排名 90）三頁搶同一「滅鼠」查詢群但零點擊；
+全站原來零處出現「24小時滅鼠」完整詞——排名天花板＋點擊流失同源。
+
+- 【/rat-control/ Meta Description 按文檔逐字更換】title/og:title/twitter:title 同步為
+  「【24小時滅鼠】家居滅鼠收費速查・十八區滅鼠師傅即日上門｜滅蟲師傅」；description/og:description/
+  twitter:description 改為文檔版「屋企或商舖突然發現老鼠？滅蟲師傅提供24小時滅鼠WhatsApp緊急登記
+  （23:00前專人即時跟進，深夜留言享次日優先上門）……明碼實價，即傳相評估！」——誠實雙軌
+  （23:00 前專人＋深夜留言次日優先），無「凌晨即刻上門」過激承諾，SERP 承諾與頁面機制完全一致
+- 【doc §2 服務時間與緊急支援公告欄】插入 web-net 後首個內容位（doc HTML 逐字＋深夜 WhatsApp 直通
+  導言；.service-hours-notice 綠色公告卡頁內 CSS，Design Tokens 色板，600px 響應式）；
+  OpeningHours schema 週一至六 09:00–18:00 與公告欄口徑一致
+- 【FAQ 第七題「半夜或凌晨先發現老鼠，可以點做？」】visible＋FAQPage JSON-LD 同步新增（6→7 題），
+  安撫＋應急防鼠指引（分散注意力）＋鎖定次日名額（留客），唔使成晚亂搵第二間
+- 【H1】「香港專業滅鼠師傅｜…」→「香港24小時滅鼠師傅｜…」（目標詞進 H1）；
+  Service schema name 補「24小時滅鼠登記」
+- 【keywords】移除「滅鼠公司邊間好」（讓予 blog-31），新增 24小時滅鼠／緊急滅鼠／深夜滅鼠
+- 【去自相殘殺·rat-control #vs-title】H2「揀滅鼠公司邊間好？傳統做法 vs…」→
+  「傳統滅鼠做法 vs 滅蟲師傅五項比較」，導言移除「搜尋『滅鼠公司邊間好』」句式；
+  揀公司意圖由頁內 web-card／文末連結導向 blog-31（連結原樣保留）
+- 【去自相殘殺·rodent→rat-control 內鏈】服務流程 FAQ 答案補深夜情境一句，錨文本
+  「24小時滅鼠緊急登記」→ /rat-control/（data-v9162="rat24h-link"；JSON-LD 純文字同步）；
+  v9.158 頁尾滅鼠收斂（105 頁→rodent）維持不動
+- 【意圖三分最終格局】rat-control＝24小時滅鼠＋家居滅鼠收費（急件）；rodent＝滅鼠公司＋服務方法（B2B）；
+  blog-31＝滅鼠公司邊間好＋防伏（揀選指南）——同一「滅鼠」詞群三頁不再互搶
+- 【sitemap／CHANGELOG】/rat-control/＋/service/rodent/ lastmod → 2026-12-11（其餘 211 條不動）；
+  零 URL 變更、零刪頁、零站內新檔；EN 頁／rat-control 5 個地區頁／tw/gba/sc 擱置板塊不動；
+  共用 CSS 零變更（版本號維持 ?v=9.156）
+
+
+## v9.161《文章錨點目錄 Jump-to Sitelinks＋WebSite 品牌名結構化數據》（2026-12-10）
 ## v9.161《文章錨點目錄 Jump-to Sitelinks＋WebSite 品牌名結構化數據》（2026-12-10）
 
 基於 v9.160，按 doc《頁面內錨點跳轉連結》優化建議執行：無痕搜「滅蟲收費」時，
