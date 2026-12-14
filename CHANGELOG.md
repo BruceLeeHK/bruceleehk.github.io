@@ -1,5 +1,37 @@
-# 修復日誌 (v9.162 — 2026-12-11)
+# 修復日誌 (v9.163 — 2026-12-14)
 
+## v9.163《/service/rodent/ 301 退役三項清理》（2026-12-14）
+
+基於 v9.162。用戶已於 Cloudflare 設定 /service/rodent/ → /rat-control/ 301 永久轉址，
+舊滅鼠服務頁正式退役，權重經 301 併入 rat-control（「24小時滅鼠」主目標頁）。
+
+- 【① sitemap】移除 https://bruceleehk.com/service/rodent/ <url> 塊（213→212 URL）；
+  /rat-control/ lastmod → 2026-12-14。註：站內無 sitemap 自動生成規則——sitemap.xml 由版本
+  patch 腳本直接維護、pack/validate 斷言 URL 數，本版斷言同步更新為 212
+- 【② 刪除舊檔案夾】website/service/rodent/（僅 index.html 78.9KB）＋website/en/service/rodent/
+  （noindex 轉址殼 718B）刪除；rodent 頁 4 張配圖（2024-hk-district-rat-statistics.jpg／
+  central-restaurant-kitchen-rat-prevention-whatsapp-consultation.jpg／smart-iot-rat.webp／
+  video-rat-baitbox.jpg）經全站查證均為跨頁共用資產（首頁／rat-control／blog-17,20,23,25,26,27 等
+  在用），無獨立資源需保留；原頁 HTML 封存至專案 archive/v9.163-rodent-archived/（不入部署包）
+- 【③ 全站內連統一改鏈】引用盤點：href="/service/rodent/…" 380 處＋fragment 4 處＋en 1 處；
+  實改 107 檔 378 處（zh 377＋en 1；rodent 頁自身 7 處自連隨頁刪除，tw/gba 擱置板塊各 2 處不動）。
+  nav「滅鼠防鼠工程（物理封堵）」105 活檔、頁尾「滅鼠收費速查」104 活檔（data-v9158 標記保留；
+  v9.158 收斂 105 檔中的第 105 檔正是 rodent 頁自身，隨刪除退出）反向收斂回 /rat-control/——
+  v9.158 收斂至 rodent 的方向反轉，內連直達免 301 跳耗；blog-25/26/27 的 #iot-title×3／
+  #ipm-title×1 因 rat-control 無對應錨點，去 fragment 直達；en/info/blog-4「rodent control page」
+  → /en/rat-control/；sc 板塊 nav 一併改鏈
+- 【rat-control 頁內 6 處 rodent 連結改為自連】nav／頁尾自連屬正常；hero「比較收費與流程」、
+  價目表後「進入滅鼠公司服務主頁→」、#rec-title 導言 3 處編輯性橫幅現指向本頁，
+  文案待後續編輯任務潤飾（本版只改 href 不動文字，保持最小變更）
+- 【SEO 意義】rodent 曝光（GSC 曝光 7・排名 22.6）經 301 全數併入 rat-control（曝光 17・排名 12.9），
+  「滅鼠」詞群收斂為 rat-control（急件＋收費）＋blog-31（揀選指南）雙頁格局；
+  「24小時滅鼠」全站唯一分布＝rat-control（v9.162 的 rodent 分支隨頁刪除）
+- 【後續建議】Cloudflare 加 /en/service/rodent/* → /en/rat-control/ 轉址規則；GSC 提交新 sitemap
+  加速 rodent 出索引；blog-27 IoT 語意連結日後可考慮改指 /commercial/#tech
+- 【紅線】零新頁、零共用 CSS 變更（?v=9.156）、tw/gba 不動、CHANGELOG 歷史保留、
+  rat-control v9.162 全組（24小時滅鼠 Meta×3／公告欄／FAQ7／H1／vs-title）不動
+
+## v9.162《「24小時滅鼠」Meta CTR 突破＋三頁去自相殘殺》（2026-12-11）
 ## v9.162《「24小時滅鼠」Meta CTR 突破＋三頁去自相殘殺》（2026-12-11）
 
 基於 v9.161，按 doc《24小時滅鼠》優化建議執行。GSC「網頁」報表顯示 /rat-control/（曝光 17・排名 12.9）、
