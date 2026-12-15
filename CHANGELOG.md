@@ -1,4 +1,43 @@
-# 修復日誌 (v9.163 — 2026-12-14)
+# 修復日誌 (v9.164 — 2026-12-15)
+
+## v9.164《Bing 前 5 零點擊修復：三賣點套用首頁＋全科滅蟲頁＋品牌詞鞏固》（2026-12-15）
+
+基於 v9.163，按用戶 Bing 站長工具數據執行兩項重點。Bing 數據：香港滅蟲公司（排名 5.04、
+27 曝光 0 點擊）、滅鼠公司（7.05、22 曝光 0 點擊）、家居滅鼠（3.17、6 曝光 0 點擊）；
+品牌詞「滅蟲師傅」排名 2.83（CTR 33.33%，Facebook／YouTube 同佔前排）。Bing 桌面用戶
+（物管、寫字樓行政、食肆、美容院）格價時最重視「明碼實價」與「專業資質」，且 SERP 頂部
+有 3-4 個付費廣告及地圖商家，自然結果須靠摘要賣點搶點擊。
+
+- 【重點一・首頁 title/desc 套用三賣點】title《滅蟲師傅｜香港專業滅蟲公司・明碼實價 HK$800 起》
+  →《滅蟲師傅｜香港專業滅蟲及滅鼠公司・明碼實價 HK$800 起》（og:title／twitter:title 同步）；
+  description 改為「【香港滅蟲公司】漁護署註冊藥劑・明碼實價 HK$800 起｜家居滅鼠、滅曱甴、
+  滅白蟻一站式處理，家居及商業均可；絕無隱藏收費，WhatsApp 即傳相報價，最快即日上門！」
+  ——三賣點（漁護署註冊藥劑・明碼實價・WhatsApp 即傳相報價）＋Bing 目標詞「香港滅蟲公司」
+  前置、「家居滅鼠」在場；AFCD 中英混寫統一為「漁護署」口語詞； og/twitter description
+  反假冒長文案（唯一官方平臺）保留不動——og 不入 Bing SERP，品牌保護訊息不損
+- 【重點一・/services/ title/desc 套用三賣點】title《【家居滅蟲】明碼實價 HK$800 起・漁護署註冊｜
+  滅曱甴/滅鼠/滅床蝨/滅白蟻＋海外遙距代辦 | 滅蟲師傅》（94 半形當量）→
+  《【家居滅蟲】漁護署註冊藥劑・明碼實價 HK$800 起・WhatsApp 即傳相報價｜滅曱甴/滅鼠/滅床蝨/
+  滅白蟻 | 滅蟲師傅》——三賣點全部前置入 Bing 可見區（約前 64 半形字元），移除「＋海外遙距代辦」
+  （正文仍有 8 處＋desc 保留語意，防 title 過長遭 Bing 重寫）；description 同步三賣點
+  ＋「5 分鐘回覆」；og:title/og:description 同步；補上缺失的 twitter:title（ og fallback 完整化）
+- 【重點二・品牌詞結構化數據複核＝已就緒】首頁 WebSite JSON-LD（name 滅蟲師傅＋url＋
+  alternateName 5 個＋SearchAction）先前版本已上線，本版驗證在場；Organization.name
+  ＝滅蟲師傅 PEST CONTROL MASTER 在場；首頁 title 本就「滅蟲師傅」開頭，本版按用戶指定
+  更新為「滅蟲師傅｜香港專業滅蟲及滅鼠公司」開頭，品牌詞+泛商業詞雙覆蓋
+- 【sitemap】/ 與 /services/ lastmod 2026-12-10→2026-12-15（內容實際變更頁）；總數 212 不變；
+  12-15×2＋12-14×1（rat-control）＋12-10×209
+- 【pagefind】整目錄清空重建（211 頁入索引）——清除 sandbox 恢復造成的 pagefind 累積
+  舊 fragment（1,647 檔→264 檔），並讓 2 頁新 title 進站內搜索索引
+- 【復原記錄】sandbox 恢復致 website/service/rodent/＋en/service/rodent/ 殘留復活
+  （78,866B＋718B，與 v9.163 封存檔逐字節一致），本版再次刪除；封存檔
+  archive/v9.163-rodent-archived/ 完好未動
+- 【防自相殘殺】首頁 title 新增「及滅鼠公司」後與 rat-control 分工明確：首頁＝品牌詞
+  （滅蟲師傅）＋泛商業詞（香港滅蟲公司／滅鼠公司品牌面），rat-control＝急件＋收費長尾
+  （24小時滅鼠／滅鼠收費／深夜急件），blog-31＝揀選指南；「24小時滅鼠」全站唯一分布
+  ＝rat-control 不變（本版新文案零 24小時滅鼠 字眼）；v9.162 Meta 組全不動
+- 【紅線】零新頁、零共用 CSS 變更（?v=9.156）、tw/gba 不動、CHANGELOG 歷史保留、
+  rat-control v9.162/v9.163 全組不動、只動 2 檔 head 區（index.html／services/index.html）＋sitemap
 
 ## v9.163《/service/rodent/ 301 退役三項清理》（2026-12-14）
 
@@ -26,8 +65,10 @@
 - 【SEO 意義】rodent 曝光（GSC 曝光 7・排名 22.6）經 301 全數併入 rat-control（曝光 17・排名 12.9），
   「滅鼠」詞群收斂為 rat-control（急件＋收費）＋blog-31（揀選指南）雙頁格局；
   「24小時滅鼠」全站唯一分布＝rat-control（v9.162 的 rodent 分支隨頁刪除）
-- 【後續建議】Cloudflare 加 /en/service/rodent/* → /en/rat-control/ 轉址規則；GSC 提交新 sitemap
-  加速 rodent 出索引；blog-27 IoT 語意連結日後可考慮改指 /commercial/#tech
+- 【後續建議】Cloudflare 加 /en/service/rodent/* → /en/rat-control/ 轉址規則
+  【✅ 已完成：用戶 2026-12-14 於 Cloudflare 補設 EN 轉址，至此 zh／en 兩條舊徑 301 齊備，
+  外部舊連結與 GSC 歷史曝光不論語言版本均合流】；GSC 提交新 sitemap 加速 rodent 出索引
+  【待用戶執行】；blog-27 IoT 語意連結日後可考慮改指 /commercial/#tech
 - 【紅線】零新頁、零共用 CSS 變更（?v=9.156）、tw/gba 不動、CHANGELOG 歷史保留、
   rat-control v9.162 全組（24小時滅鼠 Meta×3／公告欄／FAQ7／H1／vs-title）不動
 
