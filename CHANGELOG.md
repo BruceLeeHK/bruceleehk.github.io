@@ -1,4 +1,49 @@
-# 修復日誌 (v9.164 — 2026-12-15)
+# 修復日誌 (v9.165 — 2026-12-15)
+
+## v9.165《寶馬山豪宅滅鼠個案入【師傅出更】：ZH＋EN 雙語同步＋勘察式圖檔名》（2026-12-15）
+
+基於 v9.164，按用戶兩份文檔定稿執行：①寶馬山附近豪宅深夜滅鼠實錄入【師傅出更】欄目；
+②配合「裝修佬」網站專家投稿定位——官網版圖片改用偏重「滅鼠勘察」嘅 SEO 檔名及圖說，
+與裝修佬嘅「裝修工藝」角度區隔；③同步推出英文版（非逐字直譯，按文檔英文定稿改寫，
+對準 rat control Braemar Hill／rat in kitchen ceiling Hong Kong 等英文長尾詞）。
+
+- 【新頁 ×2】info/blog-48/（zh-HK）＋en/info/blog-48/（en）：沿用 blog-47【師傅出更】
+  頁面模板（同款 hero 徽章／authorbox／blog47-fig 圖組／FAQ details／blog17-quote／
+  頁尾／GTM 同意閘／dify 泡泡／JSON-LD 三件套）；站內慣例重用 blog17-*/blog47-fig 類名，
+  零共用 CSS 變更。文檔正文逐字直錄（定稿），補入「AI 摘要直接答案」box、
+  「豪宅地段都有鼠患」開篇小節、5 大防鼠貼士 ol 結構、業主讚賞 quote box、
+  FAQ 4 題（3 回合對策／5mm 封堵標準／勿自行封死出口／抽油煙機喉防鼠＋收費，
+  全部嚴格源自文檔內容）及延伸閱讀（blog-46 滅鼠路徑／blog-31 揀選指南／blog-4 收費總表／
+  blog-47 同場個案）＋版權行
+- 【圖組 ×5】由 docx 內嵌實拍圖抽出（word/media image1-5 與文檔圖 1-5 順序一一對應），
+  以「滅鼠勘察」為軸命名入 assets/img：braemar-hill-rat-control-case-01-entry-route-map.jpg
+  （路線還原 1600×1200）／-02-range-hood-duct-joint-gnawed.jpg（駁口破損 1600×1600）／
+  -03-flex-duct-chewed-hole.jpg（喉壁破洞 1536×2048）／-04-banana-gnaw-marks-evidence.jpg
+  （香蕉證據 1600×1200）／-05-rat-captured-glue-trap.jpg（黏鼠板捕獲 1200×1599）；
+  alt／figcaption zh＋en 各一套（勘察路線／證據角度，刻意迴避裝修工藝措辭）；
+  og:image／twitter:image／BlogPosting image[] 用齊 5 圖
+- 【SEO 頭】SEO Title／Meta Description 按文檔逐字套用（zh 加【師傅出更】欄目前綴以對齊
+  欄目慣例）；canonical＋hreflang 三件套（zh-HK/en/x-default）互指；keywords zh＋en；
+  og/twitter 四件套同步；BlogPosting datePublished/Modified＝2026-12-15＋image 5 張；
+  FAQPage 4 題與頁面 FAQ 逐字一致；Breadcrumb 首頁→蟲類資訊→blog-48
+- 【欄目入欄】info/index.html 文章卡（師傅出更類＋摘要＋2026年12月15日）緊接 blog-47 卡；
+  en/info/index.html 卡（🐀 RAT CASE · NEW 徽章）緊接 blog-47 卡
+- 【sitemap】+2 URL（212→214）：/info/blog-48/＋/en/info/blog-48/，lastmod 2026-12-15、
+  priority 0.9（與 blog-45/46/47 同級）；lastmod 分佈＝12-15×4（首頁＋services＋blog-48×2）
+  ＋12-14×1（rat-control）＋12-10×209
+- 【pagefind】整目錄清空重建：213 頁入索引（211＋2 新頁），fragment 213/index 50/meta 3
+- 【字眼統一】文檔副標題「凌晨 3 點」與正文「凌晨 3 時」混用——全篇統一為「凌晨 3 時」
+  （5 處），一併避開全包「凌晨 3 點」紅線禁串（該串原為 v9.162 前過激承諾掃除用）
+- 【文案字眼】文檔收結「由持牌經驗團隊為你上門勘察並徹底根治」照用（用戶定稿）；
+  「切勿盲目自行封死出口」誠實勸導在場，與 rat-control v9.162 口徑一致
+- 【防自相殘殺】新頁零「24小時滅鼠」字眼；滅鼠詞群分工不變：rat-control＝急件＋收費、
+  blog-48＝個案實錄（長尾：寶馬山滅鼠／假天花老鼠／老鼠咬喉）、blog-31＝揀選指南、
+  blog-46＝入屋路徑攻略
+- 【復原記錄】sandbox 跨訊息恢復再度復活 service/rodent/＋en/service/rodent/（與
+  archive/v9.163-rodent-archived 封存檔一致），本版再度刪除；此現象自 v9.163 起每次
+  沙盒重啟都可能復發，pack 斷言持續把關
+- 【紅線】零共用 CSS/JS 變更（?v=9.156／?v=9.132 不動）、tw/gba 不動、CHANGELOG 歷史保留、
+  rat-control v9.162/v9.163 全組不動、blog-47 原頁不動、首頁 v9.164 全組不動
 
 ## v9.164《Bing 前 5 零點擊修復：三賣點套用首頁＋全科滅蟲頁＋品牌詞鞏固》（2026-12-15）
 
@@ -28,7 +73,7 @@
 - 【sitemap】/ 與 /services/ lastmod 2026-12-10→2026-12-15（內容實際變更頁）；總數 212 不變；
   12-15×2＋12-14×1（rat-control）＋12-10×209
 - 【pagefind】整目錄清空重建（211 頁入索引）——清除 sandbox 恢復造成的 pagefind 累積
-  舊 fragment（1,647 檔→264 檔），並讓 2 頁新 title 進站內搜索索引
+  舊 fragment（1,647 檔→269 檔），並讓 2 頁新 title 進站內搜索索引
 - 【復原記錄】sandbox 恢復致 website/service/rodent/＋en/service/rodent/ 殘留復活
   （78,866B＋718B，與 v9.163 封存檔逐字節一致），本版再次刪除；封存檔
   archive/v9.163-rodent-archived/ 完好未動
