@@ -982,3 +982,23 @@ picture img {
     .nav-drop.open .nav-dropdown { display: block; }
     .nav-dropdown a { white-space: normal; padding: 8px 12px; font-size: 0.9rem; }
 }
+
+/* ===== v9.166 文章分享條（.blog-article-meta／.blog-article-tags 錨點渲染，服務頁無錨點不渲染）===== */
+.share-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 10px 0 4px; }
+.share-bar--top { margin: 4px 0 12px; }
+.share-bar--bottom { margin: 20px 0 4px; padding-top: 16px; border-top: 1px dashed var(--border); }
+.share-note { width: 100%; margin: 0 0 2px; font-size: 0.92rem; font-weight: 700; color: var(--text-main); }
+.share-btn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 15px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; line-height: 1.25; border: 1.5px solid var(--border); background: var(--light-bg); color: var(--text-main); text-decoration: none; cursor: pointer; transition: transform var(--transition), background var(--transition), box-shadow var(--transition), color var(--transition); }
+.share-btn svg { width: 15px; height: 15px; flex: none; }
+.share-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); color: var(--primary-dark); }
+.share-btn--wa { background: var(--whatsapp); border-color: var(--whatsapp); color: #fff; }
+.share-btn--wa:hover { background: var(--whatsapp-dark); border-color: var(--whatsapp-dark); color: #fff; }
+.share-btn--fb { background: #1877f2; border-color: #1877f2; color: #fff; }
+.share-btn--fb:hover { background: #0d65d9; border-color: #0d65d9; color: #fff; }
+.share-btn--native { background: #fff; }
+.share-btn--copy.is-copied { background: var(--primary-dark); border-color: var(--primary-dark); color: #fff; }
+.share-btn--copy.is-copied:hover { color: #fff; }
+@media (max-width: 480px) {
+    .share-bar { gap: 8px; }
+    .share-btn { padding: 6px 12px; font-size: 0.82rem; gap: 6px; }
+}

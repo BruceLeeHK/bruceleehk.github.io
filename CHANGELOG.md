@@ -1,5 +1,43 @@
 # 修復日誌 (v9.165 — 2026-12-15)
 
+## v9.166《文章頁原生輕量分享條：複製連結＋WhatsApp＋Facebook＋手機原生分享》（2026-12-17）
+
+基於 v9.165，按《增設分享按鈕》文檔方案執行：桌面版 Chrome 預設無右上角分享圖示，訪客
+讀完文章要多一步才能轉發；為全部【師傅出更】實戰案例與防蟲科普文章增設原生輕量分享
+功能，守住「輕量、精簡、不搶聯絡報價主按鈕焦點」大原則。
+
+- 【組件 ×1】新增 assets/js/share-buttons.js（約 5KB IIFE，defer，零第三方外掛零額外
+  請求）：自動在 .blog-article-meta 後插「標題／日期下方細粒橫排」、.blog-article-tags 後
+  插「文末分享區（含貼地引導語）」；按鈕＝複製連結（必備：clipboard API＋execCommand
+  後備，點擊即變「已複製 ✓」2 秒）＋WhatsApp（必備：wa.me?text=標題＋連結）＋
+  Facebook（推薦：sharer.php）＋手機原生分享（選配：navigator.share 偵測到才渲染，
+  一按叫出原生選單涵蓋 WeChat／Signal／AirDrop；桌面 WeChat 用戶由「複製連結」兜底）；
+  SVG 圖示全內聯（Feather Icons MIT／Font Awesome Free CC BY 4.0）；複製連結只取
+  location.origin＋location.pathname（乾淨正式網址，自動剝 query／UTM／hash）；
+  dataLayer article_share 事件（method=copy/whatsapp/facebook/native）；zh／en 文案按
+  <html lang> 自動切換；引導語分個案版（【師傅出更】／Master on Duty：轉發畀屋企人、
+  業主或裝修師傅一齊防鼠）與科普通用版（轉發畀屋企人、業主或物管一齊防蟲）；
+  try/catch 靜默零阻塞
+- 【CSS】bruceleehk.css 末尾追加 .share-bar 組件（約 20 行，全用站內 :root 變數
+  --whatsapp／--primary-dark／--border／--light-bg／--shadow-sm；不設浮動側欄底部條）；
+  全站 bruceleehk.css ?v=9.156×214／?v=9.151×2／?v=9.88×1 統一 bump 為 ?v=9.166
+  （217 處引用）令新樣式即時生效
+- 【入頁 ×102】info/blog-1..48＋diy-pest-tools＋rodent-spillover＋whitepaper-2026 及其
+  en 對應（51×2=102 頁），<script src="/assets/js/share-buttons.js?v=9.166" defer>
+  緊隨 search.js 行後（冪等錨點插入）；首頁／services／rat-control／info 欄目列表頁／
+  vote 頁一律不插（文章錨點判定天然排除——分享功能集中文章頁，服務頁唯一目標是
+  查詢落單）；christian-temple zh/en 不插（已有 v9.86 心靈卡片 Web Share 分享按鈕，
+  避免雙分享 UI）
+- 【og 覆蓋複核】102 頁 og:title／og:description／og:image／og:url 全數在場；鼠類個案
+  og 縮圖逐一視檢：blog-48＝寶馬山潛入路線圖、blog-41＝寵物安全 WhatsApp 諮詢圖、
+  blog-46＝假天花膠板佈陣圖、blog-23＝膠板餌盒摺疊示範圖——零「捕獲老鼠實拍」封面，
+  符合文檔「案例縮圖統一用破損喉管或路線圖，免群組讀者不安」紅線
+- 【sitemap】無新增 URL（214 不變）；102 頁 lastmod→2026-12-17
+- 【pagefind】整目錄清空重建（102 頁 head 變更重新索引）
+- 【紅線】不設浮動／側邊分享條（手機右下角留給主力 WhatsApp 傳相報價浮動鈕）；
+  主力服務頁零分享鈕；blog-47／blog-48 正文不動（僅加 script 行）；v9.164 meta 全組
+  不動；tw/gba 不動；CHANGELOG 歷史保留；service/rodent 不在場斷言沿用
+
 ## v9.165《寶馬山豪宅滅鼠個案入【師傅出更】：ZH＋EN 雙語同步＋勘察式圖檔名》（2026-12-15）
 
 基於 v9.164，按用戶兩份文檔定稿執行：①寶馬山附近豪宅深夜滅鼠實錄入【師傅出更】欄目；
