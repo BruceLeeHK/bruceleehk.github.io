@@ -1,5 +1,45 @@
-# 修復日誌 (v9.165 — 2026-12-15)
+# 修復日誌 (v9.167 — 2026-12-18)
 
+## v9.167《blog-28 EN head 外露修復＋英文文案 4 處＋AI 流量在地化》（2026-12-18）
+
+基於 v9.166，按用戶兩份文檔執行：①《必須立即修復的嚴重 Bug》——/en/info/blog-28/ 頂部
+外露殘缺 HTML 字串（og:description 舊文案尾部「entifier that returns…">」貼漏在閉合 > 之後，
+瀏覽器提前截斷 head，canonical／hreflang／og:image／JSON-LD 全部失效風險）＋英文文案與
+排版 4 處＋title/desc CTR 定稿；②《針對這兩組數據的 2 個實戰調整方向》——EN 高曝光頁加註
+香港在地語境＋文末海外業主遙距委託雙層 CTA；手機端體驗另行 390×844 預覽檢查。
+
+- 【head 外露 ×1】blog-28 EN og:description 殘缺尾部字串移除，og:description 同步文檔新
+  desc；全站 head 純淨度掃描（剝 comments/script/style/title 後零殘留文字）222 檔通過
+- 【og:url 錯配 ×20】blog-25/26/27/28/29/30 EN 全數錯指 /en/info/blog-24/、commercial
+  7 行業 zh＋en 錯指 /commercial/property/（同批複製腳本遺害）——全部改指自身 canonical
+  路徑；blog-28 EN BlogPosting url/mainEntityOfPage 由 zh 路徑改 /en/info/blog-28/
+- 【英文文案 ×3 類】「❓ 常見問題 FAQ」→「❓ Frequently Asked Questions (FAQ)」（blog-28/
+  29/30 EN 同批次）；wood louse 錯譯（blog-28「Bed bug (wood louse) excrement」→
+  「Bed bug (known as "木蝨" in Hong Kong) excrement」、blog-38「Bed bug = wood louse」→
+  「Bed bug = "木蝨" (muk sat)」——woodlouse 實為鼠婦／潮蟲，非床蝨）；gecko FAQ 文法
+  「Is gecko droppings toxic? Does it…」→「Are gecko droppings toxic? Do they…」（正文
+  details＋FAQPage JSON-LD 兩處同步）
+- 【排版與圖示】blog-28 EN 正文開頭重複大標題 H2 移除（橫幅 h1 保留，JSON-LD headline
+  不動）；[AI Pest Image Diagnostician]／[Pest ID Guide] 純文字方括號全站清理 ×15 檔
+  （blog-25/26/27/28/29/30/31/34/35/36/37/38/39/40 EN）；hero 徽章「🔍 🧬」加分隔點防
+  emoji 擠壓重疊（blog-28/29/30 EN，letter-spacing:1px 所致）
+- 【CTR 定稿（blog-28 EN）】title《Rat vs Cockroach vs Gecko Poop in Hong Kong (ID Guide)
+  | Pest Control Master》＋meta description 文檔逐字（含 including remote support for
+  overseas owners）；og:title／og:image:alt 同步
+- 【在地語境＋雙層 CTA（blog-28 EN）】首段補「Written for Hong Kong homes — from public
+  estates to private flats」；文末 AI／WhatsApp 主按鈕後新增海外業主盒（data-v9167）：
+  本地及外籍住戶＋英加美澳等海外業主遙距委託，連結 /en/overseas-landlord/（Remote Pest
+  Control for Overseas HK Property Owners），措辭對齊該頁既有服務承諾（WhatsApp 相片診斷、
+  租客聯絡、跨時區相片影片進度報告）
+- 【404 頂部遮擋】404.html .page-404 僅 min-height 無 padding-top，內容被 fixed header
+  覆蓋（/en/blog-28/ 舊路徑 404 場景）——inline 樣式補 padding-top:110px
+- 【sitemap】無新增 URL（214 不變）；21 頁 lastmod→2026-12-18（blog-25/26/27/28/29/30/38
+  EN ＋ commercial 7 行業 zh/en）；分佈 12-18×21＋12-17×95＋12-15×2＋12-14×1＋12-10×95
+- 【pagefind】整目錄清空重建（7 頁 head／正文變更重新索引）
+- 【紅線】zh 版全組不動；blog-28 EN 橫幅 h1／JSON-LD headline／Breadcrumb 不動；og:image
+  不動；v9.164 meta 全組不動；tw/gba 不動；share-buttons v9.166 全組不動；CHANGELOG 歷史
+  保留；service/rodent 不在場斷言沿用；重複 H2 為全站模板現象（40 頁），本版僅按文檔修
+  blog-28，其餘留待日後批次優化
 ## v9.166《文章頁原生輕量分享條：複製連結＋WhatsApp＋Facebook＋手機原生分享》（2026-12-17）
 
 基於 v9.165，按《增設分享按鈕》文檔方案執行：桌面版 Chrome 預設無右上角分享圖示，訪客
