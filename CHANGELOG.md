@@ -1,4 +1,37 @@
-# 修復日誌 (v9.167 — 2026-12-18)
+# 修復日誌 (v9.168 — 2026-12-19)
+
+## v9.168《blog-31 快答人性化＋差異賣點 Meta／開頭段＋全站快答標籤統一》（2026-12-19）
+
+基於 v9.167，按用戶 Google AI 摘要截圖（「滅鼠公司邊間好」查詢，本站右側卡片與
+hellotoby 並列）及 3 項穩健微調指示執行；核心紅線：blog-31 網址與主標題一字不動
+（自然第 1＋AI 引用第 2，避免排名波動）。
+
+- 【快答標籤人性化 ×29 檔（ZH 22＋EN 7）】「🤖 AI 摘要直接答案：」→「🛠️ 師傅重點快答：」（ZH 22 檔）；
+  EN「AI Quick Answer」→「Bruce's Quick Answer」（blog-28/29/30 EN 3 檔＋blog-31 EN）；blog-25/26/27
+  EN 殘留中文標籤（翻譯缺口）一併改為英文快答（3 檔）；全站殘留掃描歸零
+- 【Meta／OG／JSON-LD 三寫同步（blog-31 ZH+EN）】meta description、og:description、
+  BlogPosting JSON-LD description 全數由舊文（「老鼠入屋點搞？…AI 害蟲免費診斷…」）
+  換為差異賣點定稿：「滅鼠公司邊間好？滅蟲師傅四大堅持：明碼實價・漁護署註冊除害劑・
+  WhatsApp 傳相初步評估・實戰捉鼠個案公開。IPM 源頭封堵杜絕二次入侵，5 分鐘 WhatsApp
+  專人報價，十八區即約上門勘察！」——正面對沖對手「$1,500 起」低價引餌與平台
+  「免費上門檢查」話術；EN 版同步（transparent written pricing / AFCD-registered
+  pesticides / free WhatsApp photo assessment / real rat capture records）
+- 【開頭段差異賣點（blog-31 ZH+EN）】hero 段加「我哋堅持明碼實價、實戰捉鼠個案公開，
+  WhatsApp 傳相即刻免費初步評估」；正文首段加「有啲用『$1,500 起』低價引你入局、之後
+  逐項加價，有啲標榜免費上門檢查卻冇講明用咩藥劑」＋「明碼實價、書面逐項報價、
+  WhatsApp 傳相免費初步評估、實戰捉鼠個案逐一公開」加粗句；hero h1／title／TOC／
+  錨點／服務結構加粗詞全組不動
+- 【快答盒版本標記】blog-31 ZH/EN 快答盒加 data-v9168="blog31-zh/en-quick-answer"；
+  dateModified 兩版同步 → 2026-12-19
+- 【##### 複核歸零】按指示於 blog-31 原始碼搜尋「##### 服務結構」——全站 214 URL
+  HTML 無任何 Markdown 井號殘留（僅 CHANGELOG.md 屬正常 Markdown）。「服務結構」以
+  行內 <b> 呈現語義正確，無需轉標題標籤；此項為顧問預防性檢查，源碼本已乾淨
+- 【sitemap】無新增 URL（214 不變）；lastmod → 2026-12-19 ×28（ZH blog-25/26/27/28/29/
+  30/31/32/33/34/35/36/37/38/39/40/43/44/45/46/47/48 ＋ EN blog-25~30）
+- 【pagefind】整目錄清空重建（3 語言 213 頁 57,304 詞）
+- 【紅線】blog-31 title／h1／URL／canonical／hreflang／分享條 v9.166 全組不動；
+  v9.164 Bing meta 全組不動；v9.165 blog-48 雙語個案頁不動（og:image 路線圖既定）；
+  v9.167 修復組不動；tw/gba 不動；《裝修佬》投稿為外部平台動作，非本站代碼範圍
 
 ## v9.167《blog-28 EN head 外露修復＋英文文案 4 處＋AI 流量在地化》（2026-12-18）
 
