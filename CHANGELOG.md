@@ -1,4 +1,38 @@
-# 修復日誌 (v9.168 — 2026-12-19)
+# 修復日誌 (v9.169 — 2026-12-20)
+
+## v9.169《Google 評價模組更新：15 則／4.9 分全站同步＋評價連結桌面直達地圖》（2026-12-20）
+
+基於 v9.168，按用戶兩項指示執行：①滅蟲師傅 Google 地圖評價增至 15 條、總分 4.9
+（商家檔案 2026-12-20 實抓，附截圖），全站按現況重新優化；②電腦版點擊「真實評價」
+改為直達 Google 地圖商家頁，與手機版同步（用戶指定短鏈）。
+
+- 【評分口徑全站同步 4.9／15 則（38 檔）】首頁 ZH/EN 徽章 5.0→4.9、12→15 則
+  （aria-label／徽章文字／免責聲明／底部 CTA「滿分 5.0 ★」→「現評 4.9 ★」/
+  EN「5.0 ★ rating」→「4.9 ★ rating」）；Estate Wall「★ 5.0 / 5.0 Google 真實評分」
+  →「★ 4.9 / 5.0」（ZH 12 區＋EN 12 區＋rat-control ZH/EN 12 檔＋首頁 ZH/EN）——
+  4.9 非滿分，文案誠實對齊商家檔案現況，避免與 Google 實時展示矛盾；blog-42
+  「5 星滿分好評」屬單則評論描述，事實正確不動；星標圖示 ★★★★★ 維持
+  （Google 4.9 分商檔同樣顯示五星）；/rat-control/ 沿 v9.163 決策無獨立好評模組，
+  以 Estate Wall 評分行呈現
+- 【評價連結桌面直達地圖（4 href＋2 JS）】評價模組原生 href 由
+  google.com/search?q=…&ludocid=9096131924400406664#lrd=…（桌面彈評價視窗／空白
+  搜尋頁風險）改為 https://maps.app.goo.gl/imQRYpdXYcJiCAYb7（Google 地圖商家頁），
+  桌面與手機行為完全同步：首頁 ZH×2＋EN×2；手機端 JS mobileMapsUrl 兜底重寫
+  同步短鏈（ZH/EN 首頁 2 檔）；JSON-LD hasMap（8 檔 place_id 標準欄位）不動
+- 【註釋對齊】JS／CSS 註釋 v9.153「方案A」表述 → v9.169 統一短鏈表述（4 處）；
+  v9.152 註釋徽章數字同步 15 則 4.9
+- 【復原記錄】sandbox 跨訊息恢復第三度復活 service/rodent/＋en/service/rodent/
+  （v9.163 已退役、Cloudflare 301 → /rat-control/），v9.169 腳本曾命中殭屍
+  （評分行／href／JS 各 1 處），核實後按既定慣例第三次刪除（2 檔）；本輪所有
+  評分／連結更新最終落地檔＝首頁 ZH/EN＋Estate Wall 38 檔，無遺漏
+- 【sitemap】無新增 URL；lastmod → 2026-12-20 ×38（首頁 ZH/EN＋十二區 ZH/EN×2＋
+  rat-control ZH/EN×12；/service/rodent/ 沿 v9.163 不在 sitemap）
+- 【pagefind】整目錄清空重建（3 語言 213 頁 57,305 詞）——含殭屍誤入一次後
+  修正重建（214→213）
+- 【紅線】v9.168 blog-31 快答／Meta 全組不動；v9.164 Bing meta 不動；v9.166 blog-48
+  不動；tw/gba 不動（其歷史 /service/rodent/ 連結由 Cloudflare 301 兜底）；評價模組
+  三則真人評論節錄（Winnie Ng／Caroline Tsui／Joshua Tang）一字不動；不加
+  AggregateRating 結構化數據（沿 v9.152 GSC 合規決策）
 
 ## v9.168《blog-31 快答人性化＋差異賣點 Meta／開頭段＋全站快答標籤統一》（2026-12-19）
 
