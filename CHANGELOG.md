@@ -1,4 +1,32 @@
-# 修復日誌 (v9.169 — 2026-12-20)
+# 修復日誌 (v9.170 — 2026-12-20)
+
+## v9.170《blog-26「滅鼠公司」無效分流去衝突：聚焦食環署／1823／IoT 長尾》（2026-12-20）
+
+基於 v9.169。按用戶上傳之 Search Console 診斷文檔執行：blog-26/ 過去 28 天在
+「滅鼠公司」平均排 28.6 位（第 3 頁尾），52 次曝光 0 點擊（CTR 0%），屬「無效分流」。
+本次把全篇非連結位「專業滅鼠公司」字眼換為「私人防治服務／師傅／私人工程」，把
+「滅鼠公司」交易權重集中送回 /rat-control/，blog-26 歸位「食環署捉老鼠／1823滅鼠／
+屋企有老鼠／IoT鼠盒」零競爭長尾戰場。
+
+1. SEO title／og:title（ZH+EN 同步）：【食環署捉老鼠 vs 私人防治】1823 免費公共資源
+   同 IoT 科技有咩分別？／FEHD Rat Control vs Private Pest Control: 1823 Free Service
+   or IoT Monitoring?
+2. 唯一 H1：「食環署捉老鼠 vs 私人 IoT 防鼠對比：屋企有老鼠應該打 1823 定搵師傅？」
+   （橫幅與正文重複主題已收斂：正文重複 H2 整行刪除，全頁僅餘一個 H1）
+3. 橫幅徽章刪「🎩」渲染異常圖示，改「⚖️ 公共資源 vs 私人防治・一篇睇晒點揀」
+4. 去衝突位：快答／導言／七維度 H3／對比表欄目（私人防治服務（如滅蟲師傅））／
+   決策指引兩項／FAQ 三條題目（ZH 3＋EN 2）＋FAQ5 答案尾句；Meta Description
+   開場改「屋企有老鼠應該打 1823 定搵師傅？」長尾問句
+5. 標籤：刪「專業滅鼠公司」，補「1823滅鼠」「屋企有老鼠」（EN 對應 Private Pest
+   Control／Rats at Home）
+6. 三條 /rat-control/ 內鏈錨點全部保留不動：正文「專業滅鼠公司」、IoT 智慧鼠盒專節、
+   文末「進入專業滅鼠公司服務主頁」大按鈕——滅鼠公司交易權重集中送回服務主頁
+7. JSON-LD 六寫同步：headline／description／keywords／about Thing／BreadcrumbList／
+   FAQPage；BlogPosting dateModified → 2026-12-20
+8. blog-20（十八區鼠患排行榜）照同一標準收窄：keywords「滅鼠公司」→「十八區鼠患數據」
+   （ZH／EN 同步，EN「rat control company」→「rats in Hong Kong」）；blog-25 為刻意
+   主打之「滅鼠公司收費」商業詞頁，維持不動
+9. sitemap lastmod：blog-26 ZH/EN、blog-20 ZH/EN → 2026-12-20；pagefind 全量重建
 
 ## v9.169《Google 評價模組更新：15 則／4.9 分全站同步＋評價連結桌面直達地圖》（2026-12-20）
 
