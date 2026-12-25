@@ -1,4 +1,43 @@
-# 修復日誌 (v9.173 — 2026-12-24)
+# 修復日誌 (v9.174 — 2026-12-25)
+
+## v9.174《Google 站名顯示「滅蟲師傅」＋唯一官網防偽識別》（2026-12-25）
+
+基於 v9.173，按用戶指示與上傳文檔《保留「滅蟲師傅唯一官網」防偽識別》執行：Google 搜索
+「香港滅鼠公司」等詞時，網址上方顯示裸網域 bruceleehk.com 而非中文品牌名「滅蟲師傅」
+（競品 Call 師傅／滅蟲職人均顯示品牌名）。核心＝Google 站名信號（WebSite JSON-LD＋
+og:site_name）＋實體消歧義（legalName／disambiguatingDescription／sameAs 閉環）＋
+全站防偽識別。紅線：不改 <title>／og:title／canonical／hreflang／網址，保住既有排名。
+
+- 【WebSite JSON-LD 升級（首頁 ZH+EN）】加 @id（/#website）＋publisher @id 互指
+  （/#organization）；移除 GitHub Pages 無效 SearchAction（?s=）；alternateName 按文檔
+  重整（滅蟲師傅唯一官網／滅蟲師傅 Pest Control Master／… - Cedars Ltd.／Pest Control
+  Master／CEDARS Limited／bruceleehk.com）；name 維持乾淨「滅蟲師傅」
+- 【Organization／LocalBusiness 消歧義（ZH+EN 四區塊）】name 對齊「滅蟲師傅」；
+  加 legalName「CEDARS Limited」＋disambiguatingDescription（唯一官方網站 bruceleehk.com
+  ＋CEDARS Limited 營運＋官方電話／WhatsApp +852 5282 1552＋master@bruceleehk.com＋
+  與名稱相近或簡稱商戶無關）＋email；sameAs 補齊七項閉環（Instagram／Threads／YouTube／
+  X／WhatsApp 直聊／WhatsApp 頻道／Google 商家檔案短鏈）
+- 【違禁簡稱「滅蟲師」清除（文檔實戰避坑點）】首頁 og:description／twitter:description／
+  LocalBusiness 描述／EN LocalBusiness 描述／overseas-landlord 正文——一律改用
+  「唯一官方網站＋官方電話電郵＋與其他名稱相近或簡稱之商戶並無關聯」聲明，不再點名
+  對方簡稱，防止搜尋引擎把對方字詞與本網域建立關聯
+- 【og:site_name 全站統一】3 種變體（滅蟲師傅 Pest Control Master ×152／Pest Control
+  Master 滅蟲師傅 ×63／灭虫师傅 ×1）→ 全部「滅蟲師傅」共 218 檔（含 404 ZH/EN 補建；
+  0 重複、每頁僅 1 條）；og:title／<title> 零改動
+- 【頁尾防偽驗證列（216 頁）】footer-authenticity 段落改寫為文檔定稿：「滅蟲師傅唯一官網｜
+  滅蟲師傅 Pest Control Master｜CEDARS Limited｜bruceleehk.com｜master@bruceleehk.com｜
+  WhatsApp: 5282 1552＋唯一官方網站聲明」（ZH 133＋EN 83，含 ai-countdown 第三變體）；
+  舊文本的違禁簡稱與 CEDARS_LTD 拼寫一併退場
+- 【CEDARS 拼寫正規化】CEDARS_LTD ×293＋CEDARS LTD ×286 → CEDARS Limited（共 579 處；
+  x.com/CEDARS_LTD 帳號 URL 獲保護不動）；blog-47 清除中文公司名殘留「（香港卓松有限
+  公司）」；站內其余「Cedars Ltd.」別名寫法按文檔保留於 alternateName
+- 【紅線】所有網址／canonical／hreflang／og:title／<title>／meta description 主體全組不動；
+  blog-44 標題「專業滅蟲師」屬通用名詞用法，為保該頁排名本輪不動（後續再議）；
+  tw/gba/worker 不動；sitemap 零改動（214 URL）
+- 【pagefind】整目錄清空重建（213 頁／3 語言，新頁尾與站名信號入索引）
+- 【驗證】validate_v9174.py 斷言全過（全站 JSON-LD 761 區塊語法 0 錯誤；og:site_name
+  218 檔單條標準；違禁簡稱／CEDARS 舊拼寫殘留歸零）＋瀏覽器實渲染頁尾覆核
+
 
 ## v9.173《blog-34 顯示日期刷正＋blog-36 標題孤字修復＋四頁日期口徑對齊》（2026-12-24）
 
