@@ -1,4 +1,38 @@
-# 修復日誌 (v9.174 — 2026-12-25)
+# 修復日誌 (v9.175 — 2026-12-25)
+
+## v9.175《頁尾三處重複去重精簡：電話電郵公司名各歸其位》（2026-12-25）
+
+基於 v9.174，按用戶上傳文檔《首頁底部內容去重》與頁尾實況截圖執行：v9.174 將防偽
+識別列改寫為「滅蟲師傅唯一官網｜滅蟲師傅 Pest Control Master｜CEDARS Limited｜
+bruceleehk.com｜master@bruceleehk.com｜WhatsApp: 5282 1552」長清單後，頁尾同一屏
+出現三組重複（電話 52821552 頂欄一次＋聲明行一次且格式不一；電郵頂欄＋聲明行各一次；
+CEDARS Limited 版權行＋聲明行緊貼重複），「唯一官網」自我重複且斷行擠成一團。核心原則：
+每項關鍵資訊只出現一次更乾淨專業，SEO/AI 抓取不加權，品牌綁定效果（滅蟲師傅＋
+bruceleehk.com＋CEDARS Limited＋防偽聲明）完整保留。
+
+- 【頂部聯絡欄統一格式（107 頁 ZH＋105 頁 EN＋2 頁 SC）】電話標示改
+  「電話／WhatsApp：5282 1552」（有空格、一次標明雙渠道；EN「Phone / WhatsApp:」、
+  SC「电话／WhatsApp：」）；括號內「星期日及公眾假期休息｜緊急…」分隔線 ｜ 改為分號 ；
+  地址／服務區域／服務時間／電郵位置不動；tel:／mailto: 連結全數保留
+- 【版權行品牌全名合一行（216 頁）】「© 2026 CEDARS Limited. All Rights Reserved.
+  保留所有權利。」→「© 2026 滅蟲師傅 Pest Control Master（CEDARS Limited）.
+  保留所有權利。」（EN 頁「滅蟲師傅 Pest Control Master (CEDARS Limited). All Rights
+  Reserved.」）；404 頁舊變體「滅蟲師傅 CEDARS Limited. 版權所有」一併統一；
+  current-year span 結構不動
+- 【底部聲明整段精簡（216 頁）】刪除重複的電話/電郵/公司名長清單，只留一行防偽聲明：
+  「聲明：bruceleehk.com 為「滅蟲師傅唯一官網」，預約及報價請認明本頁上方官方電話
+  與電郵；本司與其他名稱相近或簡稱之機構並無關聯。」（EN「Notice: bruceleehk.com is
+  the only official website of「滅蟲師傅」(Pest Control Master). …」）；字級 0.78rem→
+  12px、行高 1.75→1.5、上距 10px→6px（按文檔建議＋現有 CSS 微調，沿用 --text-muted
+  色不加 opacity 免過淡）；桌面收工整單行，手機自然斷行
+- 【語言口徑修正（25 頁 en/ 目錄頁）】該批頁（en/info/blog 系列等）原本錯用繁中長
+  聲明＋繁中版權行，本輪隨路徑判定一併轉英文定稿版，頁尾語言與頁面語言終於一致
+- 【不動紅線】頁尾四欄導覽／關於滅蟲師傅｜简体｜隱私政策｜Cookie 設定／5 個社交圖示
+  零改動；JSON-LD（phone/email/disambiguatingDescription/legalName/sameAs）完整保留
+  承載聯絡資料；og:site_name（v9.174「滅蟲師傅」）不動；tw/gba 擱置軌道不動；
+  sitemap 零改動（模板級修改不刷 lastmod，避免排名信號抖動）；3 頁文章署名行
+  （rodent-spillover／whitepaper-2026／christian-temple-pest-control）屬正文元素不在
+  頁尾範圍
 
 ## v9.174《Google 站名顯示「滅蟲師傅」＋唯一官網防偽識別》（2026-12-25）
 
