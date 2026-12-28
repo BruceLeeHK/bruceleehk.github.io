@@ -1,4 +1,37 @@
-# 修復日誌 (v9.176 — 2026-12-27)
+# 修復日誌 (v9.177 — 2026-12-28)
+
+## v9.177《AI 概覽 WhatsApp 號碼露出強化＋全站 Markdown 符號防漏掃描清除》（2026-12-28）
+
+基於 v9.176，按用戶 12-28 兩項指示執行：①桌面版 AI 概覽已推薦「滅蟲師傅 CEDARS Limited」，
+爭取 WhatsApp 5282 1552 同步露出；②SERP 推薦卡描述出現 #####／* 符號，全站排查
+blog-34/36/38 及共用模組一併消除。
+
+- 【全站 Markdown 符號防漏掃描（223 檔）】新增 scan_v9177.py：可見文字節點／meta／og／
+  twitter／<title>／JSON-LD 全字串六層掃描 ##、**、行首 *、反引號、content="...">>。
+  blog-31/34/36/38 zh＋en 原始碼零符號；抓出真實殘留 54 處、分三類：
+  （a）services zh 5 處＋en services 4 處 pricing-note 行首 "* "；（b）首頁／ai／en 首頁免責
+  聲明行首 "* " 3 處；（c）blog-9/10/11 zh＋en/blog-10/11 標籤 "# " 帶空格 26 處。
+  SERP 卡 ##### 符號判定為 Google AI 概覽引用卡生成的摘要文物（非原始碼漏出），
+  已部署版無此符號；配合本次清源＋重交索引可消除復發。
+- 【符號清除（54 處）】pricing-note 及免責聲明去除行首 "* "（保留弱化小字樣式，
+  純句起首）；標籤 "# " 去空格對齊 en/blog-9 既有無空格格式（#AI 智慧滅蟲），
+  26 個標籤全站格式統一；修復後全站掃描零殘留。
+- 【WhatsApp 5282 1552 號碼露出強化】blog-31 zh meta description／og:description／
+  Article JSON-LD description 同步植入號碼（「漁護署註冊除害劑・WhatsApp 5282 1552 傳相
+  初步評估」）；可見 FAQ「可唔可以即日上門」答案＋FAQPage JSON-LD 同步植入
+  （「工作日 WhatsApp 5282 1552 影相查詢」）——快答區名片＋歸類框名片（v9.176）不動；
+  rat-control meta／og／twitter 三處「24小時滅鼠WhatsApp 5282 1552緊急登記」；
+  service/rodent 三處「WhatsApp 5282 1552 免費 AI 估價」。
+- 【Article JSON-LD image 增補】blog-31 image 陣列增補實拍圖
+  braemar-hill-rat-control-case-01-entry-route-map.jpg（1600×1200，寶馬山入屋路線圖），
+  og:image 維持 og-cover.jpg（1344×768）；提升 AI 概覽引用卡帶圖機率（對齊 Toby 卡優勢）。
+- 【日期三層對齊（blog-31 zh）】實質增補（FAQ 號碼植入＋meta／JSON-LD 變更）：顯示日期
+  與 dateModified 12-27→12-28，sitemap lastmod 同步 12-28；datePublished 2026-10-28 不動；
+  en 版零內容改動不刷日期（lastmod 維持 12-22）。
+- 【不動紅線】唯一 H1／JSON-LD headline／BreadcrumbList 三處同步不動；快答區既有文案
+  與兩張名片原文不動；五大防伏指標與三大類型對比表結構不動；og:site_name「滅蟲師傅」
+  不動；評價口徑 14 則／5.0／新短鏈不動；v9.175 頁尾去重成果不動；tw/gba 擱置軌道不動；
+  pagefind 整目錄清空重建（213 頁／3 語言）。
 
 ## v9.176《手機黑箭頭全站清除＋blog-31 CTA 變形修復＋AI 概覽品牌名片》（2026-12-27）
 
