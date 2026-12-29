@@ -1,4 +1,53 @@
-# 修復日誌 (v9.177 — 2026-12-28)
+# 修復日誌 (v9.178 — 2026-12-29)
+
+## v9.178《搶佔 AI 摘要／概覽至高點：4 大打法落地＋blog-31 模式擴展至全蟲類》（2026-12-29）
+
+基於 v9.177，按用戶上傳文檔《搶佔AI摘要和概覽至高點》三項指示執行：①blog-31 線上 HTML
+殘留符號確認已清潔（AI 卡片 ##### 判定為 Google 生成摘要文物，暫不理會）；②落實 4 大打法，
+確保「滅蟲師傅」品牌、CEDARS Limited 與 WhatsApp 5282 1552 被谷歌 AI 收錄／推薦；
+③將 blog-31 成功模式擴展至白蟻、蜂、床蝨等蟲類，提升搜索排名與成交轉化。
+
+- 【打法三收尾：og:site_name 全站統一（220 頁）】v9.174 僅統一了 109 頁，本輪掃出殘留
+  3 種變體（「滅蟲師傅 Pest Control Master」80 頁、「Pest Control Master 滅蟲師傅」25 頁、
+  简体「灭虫师傅 Pest Control Master」1 頁）全數規範為唯一 content="滅蟲師傅"；
+  終態全站 220 頁每頁恰好 1 條、零變體——SERP 站名信號與 AI 實體綁定單一口徑。
+  首頁 WebSite／Organization JSON-LD（@id 互指、legalName CEDARS Limited、
+  disambiguatingDescription 含唯一官網＋官方電話 +852 5282 1552、sameAs 官方頻道、
+  無效 SearchAction 已除）v9.174 已達標，本輪零改動；頁尾精簡三區 v9.175 已達標不動。
+- 【打法四：blog-31 兩個跳轉位預填 WhatsApp】「2026 收費參考」段落落地點（📊 全蟲種比較行後）
+  與「5 大防伏指標」歸類框名片後各植一顆綠色預填按鈕，預填語境分別為「按收費參考查詢滅鼠
+  連封堵報價」與「按 5 大防伏指標查詢勘察同預約」；唯一 H1／快答區／五指標／對比表結構
+  零改動（紅線）；/ai/＋en/ai 診斷結果頁新增「帶蟲種報價」CTA（預填含【蟲種】／[PEST]
+  佔位，用戶開對話後補上），完成 AI 工具互動攔截閉環。
+- 【打法一：10 頁低點閱率目標頁快答＋名片＋語境化預填】blog-28（糞便圖鑑快答框內加名片＋
+  「傳相辨蟲屎・免費初步判斷」按鈕）、blog-30 zh＋en/blog-30（中文加名片＋傳相按鈕；英文版
+  新增藍色「Hong Kong Service Only｜滅蟲師傅 (Official Site: bruceleehk.com｜CEDARS
+  Limited)」香港篩選橫幅＋Send Photo / HK Quote 按鈕，防撞名外籍客承接）、blog-4 zh＋
+  en（2026 滅蟲收費總表：目錄後／價目表前插快答卡，快答逐項對齊頁面價目表 HK$900/$1,500
+  –3,800/$2,800/$3,000/$800；名片＋按蟲種同呎數查詢書面報價按鈕；hero 中英互連），
+  en/blog-4 頂部膠囊「Smart pest control starts with Pest Control Master」改為
+  「Hong Kong Licensed-Grade IPM｜滅蟲師傅 (bruceleehk.com) · CEDARS Limited」品牌綁定、
+  消除英文撞名單獨露出；blog-25 轉型純物管／食肆 B2B（hero 按鈕改「物管／食肆書面報價・
+  5 分鐘回覆」＋預填招標詢盤；快答框內加「家居客戶分流」跳 blog-31＋商業合規名片；
+  頂部膠囊模糊紅點圖示 fa-satellite-dish 換 fa-file-invoice-dollar）；blog-44 加名片＋
+  對症治理速達（滅曱甴／滅鼠／10 大害蟲圖鑑內鏈）＋傳相對症評估按鈕；blog-35 蟑螂、
+  blog-36 螞蟻快答框各加名片＋勘察／餌劑報價預填按鈕。名片統一寫法「滅蟲師傅（唯一官網
+  bruceleehk.com｜CEDARS Limited）｜Google 5.0 評分 IPM 團隊，漁護署註冊除害劑、包勘察
+  與源頭封堵、書面透明報價（單次滅鼠連評估 HK$1,500–3,800 起）」（純 HTML 零 Markdown
+  符號；不標曱甴價，避免與 blog-4 價目表 HK$900 起及 blog-35 HK$900–1,800 矛盾）。
+  blog-34／38／46／26 及黃蜂雙頁（/wasp-nest/、/service/wasp/）首屏 WhatsApp 預填按鈕
+  實審已在場，按文檔「保持結構不亂動」零改動；blog-44 og:image 維持 og-cover.jpg（無
+  主題相符實拍圖，避免文不對題）。
+- 【打法二（地區×蟲種矩陣）】按文檔排期屬第 3–4 週批次，本輪未動工（僅完成服務／地區頁
+  在場確認：地區頁 24.2%／服務急單頁 12.1% 點閱率結構保持）。
+- 【日期三層對齊（12 頁）】實質增補頁（blog-4±en、blog-25/28/30/31/35/36/44、en/blog-30、
+  /ai/±en）：顯示日期與 dateModified → 2026-12-29，sitemap 12 個 URL lastmod 同步 12-29；
+  各頁 datePublished 歷史事實不動。
+- 【不動紅線】首頁 title／og:title／meta description、blog-31 唯一 H1／headline／
+  BreadcrumbList、快答既有文案、五大防伏指標與三大類型對比表、評價口徑 14 則／5.0／
+  新短鏈 ToeZ5USsoyFTLbZn9、v9.175 頁尾三區、www 301、tw/gba 擱置軌道；pagefind 整目錄
+  清空重建（213 frag／en、zh-hans、zh-hk）。驗證 99 項斷言＋打包在場／不在場抽查全過；
+  實渲染截圖覆核 1280／390 零水平溢出。
 
 ## v9.177《AI 概覽 WhatsApp 號碼露出強化＋全站 Markdown 符號防漏掃描清除》（2026-12-28）
 
