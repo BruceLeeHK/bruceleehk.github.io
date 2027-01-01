@@ -87,7 +87,9 @@
     /* ---------- Dynamic Year (版權年份自動更新) ---------- */
     function initYear() {
         const el = document.getElementById('current-year');
-        if (el) el.textContent = new Date().getFullYear();
+        /* v9.180：年份顯示為 2026–當前年份區間（原改寫為單一年份會令頁尾只顯示 © 2027） */
+        const _y = new Date().getFullYear();
+        if (el) el.textContent = _y > 2026 ? '2026\u2013' + _y : '2026\u2013' + (_y + 1);
     }
 
     /* ---------- Floating AI Assistant (右下角滅蟲師妹視窗控制) ---------- */

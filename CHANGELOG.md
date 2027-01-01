@@ -1,4 +1,21 @@
-# 修復日誌 (v9.179 — 2026-12-31)
+# 修復日誌 (v9.180 — 2027-01-01)
+
+## v9.180《元旦首日微調：床蝨起步價校正＋頁尾版權年份區間修復＋首頁好評核算更新》（2027-01-01）
+
+- 【blog-4 床蝨起步價】/info/blog-4/（zh＋en 對應頁）床蝨（木蝨）起步價 HK$3,000 起 →
+  HK$1,600 起：meta description／og:description／師傅重點快答／價目表列／收費級距 h3／
+  內文段落共 12 處同步；URL、內鏈、其餘蟲種價目零改動。
+- 【頁尾版權年份根因修復】assets/js/bruceleehk.js initYear() 原將 #current-year 覆寫為
+  單一年份（線上實際只顯示 © 2027），改為「2026–」＋當前年份區間（© 2026–2027，隨年自動延續）。
+- 【頁尾版權行統一】zh 頁尾「（CEDARS Limited）. 保留所有權利。」→「（CEDARS Limited）｜
+  保留所有權利。」（107 頁）；sc/privacy 品牌行補齊「滅蟲師傅 Pest Control Master
+  （CEDARS Limited）」；info/index.html 與 en/info/index.html 頁尾年份 span「2027–2027」
+  異常 →「2026–2027」；en 頁尾維持英文句式，年份隨 JS 統一。
+- 【首頁好評核算更新】首頁（zh＋en）→「（15則 Google 真實好評 · 2027-1 核算）」，連同
+  aria-label／按鈕文字／說明文字 14→15 同步；en 版「Dec 2026」→「Jan 2027」。
+- 【日期口徑】sitemap /en/ lastmod → 2027-01-01；blog-4 zh/en dateModified 維持 2027-01-01；
+  datePublished 全站零改動；URL 絕不改。
+
 
 ## v9.179《2027 跨年「零損權重版」：元旦黃金窗口第 1 波》（2026-12-31）
 
