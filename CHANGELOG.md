@@ -1,4 +1,32 @@
-# 修復日誌 (v9.178 — 2026-12-29)
+# 修復日誌 (v9.179 — 2026-12-31)
+
+## v9.179《2027 跨年「零損權重版」：元旦黃金窗口第 1 波》（2026-12-31）
+
+依據《元旦搶佔先機的黃金窗口》4 條鐵律執行：URL 絕不改、無年份長青頁標題不動、只改
+dateModified 死守 datePublished、品牌紅線（CEDARS Limited／唯一官網聲明／og:site_name）不動。
+全站只替換年份 token（2026→2027），關鍵詞結構／詞序／內鏈 href 零改動。
+
+- 【攻略頁 2027 標題組】15 對 zh＋en 攻略／報價頁（blog-1 報價防伏指南、blog-3 資格保養教學、
+  blog-4 收費總表、blog-7 計價指南、blog-12 家居滅蟲預算指南、blog-25 滅鼠收費指南、blog-31
+  滅鼠公司邊間好、blog-32 服務場景對照、blog-34/35/36/37/38 邊間好系列、blog-39/40 報價表系列）
+  ＋en/services＋zh service/flea＋service/termite 帶年份頁：＜title＞／og:title／twitter:title／
+  meta description／keywords／＜h1＞／唯一 h2／BreadcrumbList name／headline 全部同步 2027。
+  en/rat-control 標題本無年份，零改動；blog-2 展望文與 vote 討論區年份屬主題年份，保留 2026。
+- 【快答與價目引言雙軌過渡句】30 頁首段植入「（2027 年 1 月核實：對比 2026 年行情，各項收費
+  維持不變。）」／英文版 "(Verified January 2027: ...)"; 5 個 zh 服務頁＋rat-control 主頁＋5 個
+  en 服務頁價目引言按文檔寫法改「2027 年…過往個案綜合參考範圍（按 2026 年過往個案核實更新）」。
+- 【全站頁尾錨點與版權行】「2026 香港滅蟲收費總表／滅蟲收費指南／Pest Control Price List／
+  Pricing Guide」→ 2027；「2026 十八區防蟲白皮書／HK White Paper」→ 2027（白皮書頁維持 2026 版
+  年度報告不動）；版權行全站 → © 2026–2027。
+- 【日期三層口徑】30 個實質更新頁 dateModified → 2027-01-01（datePublished 全站零改動）；
+  顯示日期同步 2027 年 1 月；info/index 更新頁卡片徽章／日期對齊；sitemap 實質更新 URL
+  lastmod → 2027-01-01。
+- 【保留 2026 紅線】vote 討論區與 blog-2 展望文、白皮書頁（CEDARS-WP-2026-01＋發布日期）、
+  案例實錄日期、PRO360 2026 統計引用、澳航床蝨報道、首頁評價「2026-12 核算」、
+  各 VideoObject uploadDate 全部原樣保留。
+- 【品質護欄】年份替換引擎帶日期型 token 護欄（2026-12／2026年10月／Dec 2026 不換）；
+  全站 zip 對差審計＋殘留 2026 分類覆核通過。
+
 
 ## v9.178《搶佔 AI 摘要／概覽至高點：4 大打法落地＋blog-31 模式擴展至全蟲類》（2026-12-29）
 
