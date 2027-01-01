@@ -1,4 +1,24 @@
-# 修復日誌 (v9.181 — 2027-01-01)
+# 修復日誌 (v9.182 — 2027-01-01)
+
+## v9.182《頁尾年份快取破壞修復：bruceleehk.js 升版強制刷新》（2027-01-01）
+
+- 【根因】v9.180 已把頁尾年份改為「© 2026–2027」（全站 217 頁靜態 span 與 JS
+  initYear 區間輸出均已修正，兩者至今仍正確），但 bruceleehk.js 派送 URL 仍為
+  ?v=9.132（/service/rodent/ 兩頁更舊為 ?v=9.88），且 _headers 對 /assets/js/*
+  訂立 max-age=31536000, immutable（一年快取、禁止重新驗證）——舊訪客瀏覽器與
+  CDN 邊緣節點一年內不會重新下載修正後的 JS，開頁時仍被舊版 initYear 以單一
+  年份「2027」即時覆寫頁尾，實見「© 2027 滅蟲師傅 Pest Control Master（CEDARS
+  Limited）｜保留所有權利。」
+- 【修復一（cache-bust）】全站 213 處 bruceleehk.js 引用升版
+  ?v=9.132／?v=9.88 → ?v=9.182（涵蓋 /assets/、../assets/、../../assets/、
+  assets/ 四種路徑形態）：新 URL 從未被任何瀏覽器或 CDN 快取，必定取得 v9.180
+  修正版 JS；JS 檔本身內容零改動（與 v9.181 位元組一致）。
+- 【修復二（快取政策根因）】_headers /assets/js/* 與 /assets/css/* 由一年
+  immutable 放寬為 max-age=604800（7 日、可重新驗證）：日後任何資源更新最長
+  7 日自然生效；圖片／影片（檔名唯一）維持一年 immutable 不動。
+- 【零損】可見文字內容零變化（僅 script 版本參數）；URL／內鏈／sitemap.xml
+  （214 URL）／datePublished／JSON-LD 零改動；pagefind 全量重建核對。
+
 
 ## v9.181《床蝨價口徑統一：blog-1／32 對齊 blog-4 新起步價》（2027-01-01）
 
